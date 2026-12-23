@@ -32,16 +32,9 @@
         <input id="deepSearch" type="text" placeholder="Deep dive: search rules, modes, skill shots..." class="w-full bg-slate-800/50 border border-slate-700 rounded-lg px-4 py-2 text-sm text-slate-200 placeholder-slate-500 focus:outline-none focus:ring-1 focus:ring-blue-400">
       </div>
     </div>
-    <!-- Live search results -->
-    <div id="searchResults" class="hidden mb-6 grid gap-2"></div>
-    <div id="recentSection" class="mb-6">
-      <h2 class="text-sm font-semibold text-slate-400 uppercase tracking-wider mb-3">Recent Games</h2>
-      <div id="recentList" class="flex gap-3 overflow-x-auto pb-2 scrollbar-thin"></div>
-    </div>
-    <div id="detail" class="hidden"></div>
-    <div id="home" class="text-center text-slate-500 py-12">
-      <i class="fas fa-search text-4xl mb-4 opacity-40"></i>
-      <p>Search for a machine or pick a recent one</p>
+    <div class="mb-6">
+      <h2 id="listHeading" class="text-sm font-semibold text-slate-400 uppercase tracking-wider mb-3">All Games</h2>
+      <div id="machineList" class="grid gap-2"></div>
     </div>
   </div>
   <script src="data.js"></script>
