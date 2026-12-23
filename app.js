@@ -31,6 +31,10 @@ function showMachine(id) {
   const detail = document.getElementById("detail");
   detail.classList.remove("hidden");
 
+  // Clear search results display
+  document.getElementById("searchResults").innerHTML = "";
+  document.getElementById("searchResults").classList.add("hidden");
+
   // Ball one first (fast)
   detail.innerHTML = `
     <div class="section">
@@ -93,6 +97,8 @@ function hideDetail() {
   document.getElementById("detail").classList.add("hidden");
   document.getElementById("home").classList.remove("hidden");
   document.getElementById("search").value = "";
+  document.getElementById("searchResults").innerHTML = "";
+  document.getElementById("searchResults").classList.add("hidden");
 }
 
 function filterMachines(query) {
@@ -105,51 +111,52 @@ function filterMachines(query) {
   );
 }
 
-document.getElementById("search").addEventListener("input", (e) => {
-  const q = e.target.value.trim();
-  if (!q) {
-    document.getElementById("detail").classList.add("hidden");
-    document.getElementById("home").classList.remove("hidden");
+function renderSearchResults(results, query) {
+  const container = document.getElementById("searchResults");
+  if (!results.length) {
+    container.innerHTML = `
+      <div class="card rounded-lg p-4 text-center text-slate-400 text-sm">
+        No machines found for “${query}”
+      </div>
+    `;
+    container.classList.remove("hidden");
     return;
   }
-  const results = filterMachines(q);
-  const detail = document.getElementById("detail");
-  document.getElementById("home").classList.add("hidden");
-  detail.classList.remove("hidden");
+  container.innerHTML = results.map(m => `
+    <div class="card rounded-lg p-3 cursor-pointer hover:bg-slate-700 transition" onclick="showMachine('${m.id}')">
+      <div class="font-medium">${m.name}</div>
+      <div class="text-xs text-slate-400">${m.manufacturer} ${m.year}</div>
+      <div class="text-xs text-blue-300 mt-1 line-clamp-1">${m.easterEgg}</div>
+    </div>
+  `).join("");
+  container.classList.remove("hidden");
+}
 
-  if (results.length === 1) {
-    showMachine(results[0].id);
-  } else if (results.length > 1) {
-    detail.innerHTML = `
-      <h3 class="text-lg font-semibold mb-3">Results for “${q}”</h3>
-      <div class="grid gap-2">
-        ${results.map(m => `
-          <div class="card rounded-lg p-3 cursor-pointer hover:bg-slate-700" onclick="showMachine('${m.id}')">
-            <div class="font-medium">${m.name}</div>
-            <div class="text-xs text-slate-400">${m.manufacturer} ${m.year} · ${m.easterEgg}</div>
-          </div>
-        `).join("")}
-      </div>
-    `;
-  } else {
-    detail.innerHTML = `
-      <div class="card rounded-lg p-6 text-center">
-        <i class="fas fa-search text-3xl text-slate-500 mb-3"></i>
-        <p class="text-lg font-medium">No strategy loaded for “${q}”</p>
-        <p class="text-slate-400 text-sm mt-2">This machine isn’t in the current set yet. Try one of the recent games above, or ask the Pinball tournament bot for it.</p>
-        <button onclick="hideDetail()" class="mt-4 text-blue-400 hover:text-blue-300 text-sm">Clear search</button>
-      </div>
-    `;
+document.getElementById("search").addEventListener("input", (e) => {
+  const q = e.target.value.trim();
+  const detail = document.getElementById("detail");
+  const home = document.getElementById("home");
+  const resultsContainer = document.getElementById("searchResults");
+
+  if (!q) {
+    detail.classList.add("hidden");
+    home.classList.remove("hidden");
+    resultsContainer.innerHTML = "";
+    resultsContainer.classList.add("hidden");
+    return;
   }
+
+  const results = filterMachines(q);
+  detail.classList.add("hidden");
+  home.classList.add("hidden");
+  renderSearchResults(results, q);
 });
 
 document.getElementById("deepSearch").addEventListener("input", (e) => {
   const q = e.target.value.trim().toLowerCase();
   if (!q || !currentMachine) return;
-  // Highlight or scroll to matching section (simple version)
   const detail = document.getElementById("detail");
   if (detail.textContent.toLowerCase().includes(q)) {
-    // Could add more sophisticated highlighting later
     console.log("Deep dive match found for:", q);
   }
 });
