@@ -71,12 +71,22 @@ function machineBody(m) {
   `;
 }
 
+function backglassPlaceholder() {
+  const span = document.createElement("span");
+  span.className = "text-slate-500 text-lg";
+  span.innerHTML = '<i class="fas fa-image" aria-hidden="true"></i>';
+  return span;
+}
+
 function cardHtml(m) {
   const open = expanded.has(m.id);
   return `
     <div class="card rounded-xl overflow-hidden ${open ? "ring-1 ring-blue-500" : ""}" data-id="${esc(m.id)}">
-      <button type="button" class="w-full text-left px-4 py-3 flex items-center justify-between gap-3 hover:bg-slate-700 transition card-header" aria-expanded="${open}" onclick="toggleCard('${esc(m.id)}')">
-        <span class="min-w-0">
+      <button type="button" class="w-full text-left px-3 py-2 flex items-center justify-between gap-3 hover:bg-slate-700 transition card-header" aria-expanded="${open}" onclick="toggleCard('${esc(m.id)}')">
+        <span class="backglass-thumb shrink-0 w-14 h-11 rounded-md overflow-hidden bg-slate-800 border border-slate-700 flex items-center justify-center">
+          ${m.backglass ? `<img src="${esc(m.backglass)}" alt="${esc(m.name)} backglass" loading="lazy" decoding="async" class="w-full h-full object-contain" onerror="this.replaceWith(backglassPlaceholder())">` : '<i class="fas fa-image text-slate-500 text-lg" aria-hidden="true"></i>'}
+        </span>
+        <span class="min-w-0 flex-1">
           <span class="block font-semibold text-white truncate">${esc(m.name)}</span>
           <span class="block text-xs text-slate-400 truncate">${esc(m.manufacturer)} · ${esc(m.year)}</span>
         </span>
