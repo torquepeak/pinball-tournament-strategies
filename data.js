@@ -6,6 +6,7 @@ const machines = [
     year: 2017,
     pinside: "https://pinside.com/pinball/machine/total-nuclear-annihilation",
     playfieldImage: "https://imgproxy.pinside.com/oYdhCdpJWn17oxTTfM2QlKUHIn9qMhjqhORfZqC1xAk/rs:fit:1024/fn:pinside_archive_2483_e74262ee73a1/enc/6Rxn65KsMSOBq5_SczKOCe67lr7Cj84zmVLAunS6wtY48xh1kmK_Qkz3yLoXBcC2Cp7iEU5zM1ILwzyQDbACw7N53z_sVeouWXAmbg7HUOTxP-wkDdU0Jy22YItGGKXH.jpg",
+    backglass: "images/backglass/tna.webp",
     easterEgg: "Hands-free skill shot spots a lane and fills the reactor grid instantly.",
     ballOne: {
       skillShot: "Pick a CORE lane before plunging (don't flip after plunging) for the Hands-Free Skill Shot—100K, completes the reactor grid, and spots a lane ball save. Or full plunge and flip into the right lock lane (100K + lock).",
@@ -22,6 +23,7 @@ const machines = [
     year: 2021,
     pinside: "https://pinside.com/pinball/machine/godzilla-premium",
     playfieldImage: "https://imgproxy.pinside.com/xhZPuSMTOEKMWMmvMXtvpwzjtIjabB1P0ijwTTUFhwo/rs:fit:1024/fn:pinside_archive_2986_ed7f6ae1d904/enc/68GBcCIi4wS_bT8FM4HebGgPf2Hg97UnuXBRRerLuLJxhRfT1J6lO5Vc-rSw1x4hJzZxLc2yEbrQ_3txWOCCh33j8EQbqTTJntoHuAjxnJukTm2DAZuhZLTY3gCcAbV2.jpg",
+    backglass: "images/backglass/godzilla-premium.webp",
     easterEgg: "Premium requires 3 physical locks in the building for Godzilla MB (Pro starts on 1 hit at 0%).",
     ballOne: {
       skillShot: "Full plunge into the left spinner lane behind the upper flipper (5M+ and 8 sec ball save), or soft plunge to the right-side switch for easy control.",
@@ -38,6 +40,7 @@ const machines = [
     year: 1992,
     pinside: "https://pinside.com/pinball/machine/the-getaway-high-speed-ii",
     playfieldImage: "https://www.ipdb.org/images/1160/image-2.jpg",
+    backglass: "images/backglass/getaway.webp",
     easterEgg: "No traditional plunge skill shot—the launch feeds the upper flipper and counts as an RPM.",
     ballOne: {
       skillShot: "No traditional plunge skill shot—the launch feeds the upper flipper and counts as an RPM. Shoot the right orbit right away.",
@@ -54,6 +57,7 @@ const machines = [
     year: 2023,
     pinside: "https://pinside.com/pinball/machine/sonic-the-hedgehog",
     playfieldImage: "https://www.kineticist.com/content/images/2023/10/Sonic-Playfield.jpg",
+    backglass: "images/backglass/sonic.webp",
     easterEgg: "First Chaos Emerald is free at the lockup. Green Hill Zone is the easiest mode.",
     ballOne: {
       skillShot: "On ball 1, shoot the center or left ramp to the upper playfield and hit Eggman within 20 seconds (5M+ hurry-up and 2x boss battles on ball 1). On later balls, pick an award before plunging and hit any white shot (pink for super).",
@@ -70,6 +74,7 @@ const machines = [
     year: 2025,
     pinside: "https://pinside.com/pinball/machine/star-wars-fall-of-the-empire",
     playfieldImage: "https://www.sternpinball.com/wp-content/uploads/2025/01/Star-Wars-Fall-of-the-Empire-Playfield.jpg",
+    backglass: "images/backglass/starwars-foe.webp",
     easterEgg: "Center ramp (Han) is the easiest shot on every model. Premium has a moving ramp and Jedi Save.",
     ballOne: {
       skillShot: "Every shot is lit off the plunge, and hitting one within a few switches is a super (6M). Aim for the Droids target to spot a Hoth lock.",
@@ -86,6 +91,7 @@ const machines = [
     year: 1978,
     pinside: "https://pinside.com/pinball/machine/mata-hari",
     playfieldImage: "https://www.ipdb.org/images/1547/image-3.jpg",
+    backglass: "images/backglass/mata-hari.webp",
     easterEgg: "Pure bonus-building game. No modes or multiball. Don't tilt—almost all score is end-of-ball bonus.",
     ballOne: {
       skillShot: "Soft plunge into the top saucer (advances bonus X).",
@@ -102,6 +108,7 @@ const machines = [
     year: 1980,
     pinside: "https://pinside.com/pinball/machine/black-knight",
     playfieldImage: "https://imgproxy.pinside.com/1F-BEnbZjwTiWr_dBI95TUqPjb5MZyG2QBvnWBJzoOc/rs:fit:1024/fn:pinside_archive_51_cebd6760ba92/enc/7D30NuTnwNpYW0CtvDJwOzIOjtNSPRU8GYL1HKLAJ18HCMWH9EmXDfPKzFL0Z0ZX6Nq5x5DE8PPrD6PjYG5gq6ELDVOp-tk-Wi6bYAR50rqolqF7vHg4DuqMosU6MG0K.jpg",
+    backglass: "images/backglass/black-knight.webp",
     easterEgg: "First solid-state game with a multi-level playfield and the first with Magna-Save. Plunge hard and hold both upper flippers for an easy lock path into multiball.",
     ballOne: {
       skillShot: "Full plunge while holding both upper flippers upright for a controlled shot into the upper lock path (starts toward multiball).",
@@ -118,6 +125,7 @@ const machines = [
     year: 2023,
     pinside: "https://pinside.com/pinball/machine/foo-fighters-pro",
     playfieldImage: "",
+    backglass: "images/backglass/foo-fighters.webp",
     easterEgg: "Hold the left flipper up when the Overdrive left outlane post rises on Premium/LE so the ball bounces back into play (Pro auto-returns it).",
     ballOne: {
       skillShot: "Short plunge into the 3 drop targets (250K + flashing Van Mod + 5s ball save), or soft plunge into the Rock-O-Meter lane beside the shooter lane to advance Playfield X.",
@@ -134,6 +142,7 @@ const machines = [
     year: 2019,
     pinside: "https://pinside.com/pinball/machine/black-knight-sword-of-rage-pro",
     playfieldImage: "https://sternpinball.com/wp-content/uploads/2019/03/BlackKnight-Pro-Playfield-01a.jpg",
+    backglass: "images/backglass/black-knight-sword-of-rage-pro.webp",
     easterEgg: "Pressing Magna-Save doesn't just save the right outlane—it cashes out all active Super Modes as a Super Jackpot (up to 3x during KNIGHT Multiball).",
     ballOne: {
       skillShot: "Soft plunge into the lit top W-A-R lane (750K+); hold left flipper without changing lanes for 3x value, or hold left flipper and hit a center shot (flail, center target, or shield) for a 1.5M+ Super Skill Shot.",
