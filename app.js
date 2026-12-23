@@ -22,7 +22,6 @@ function showMachine(id) {
   if (!m) return;
   currentMachine = m;
 
-  // Update recent
   recent = [id, ...recent.filter(x => x !== id)].slice(0, 8);
   localStorage.setItem("pinballRecent", JSON.stringify(recent));
   renderRecent();
@@ -31,11 +30,9 @@ function showMachine(id) {
   const detail = document.getElementById("detail");
   detail.classList.remove("hidden");
 
-  // Clear search results display
   document.getElementById("searchResults").innerHTML = "";
   document.getElementById("searchResults").classList.add("hidden");
 
-  // Ball one first (fast)
   detail.innerHTML = `
     <div class="section">
       <div class="flex items-start justify-between mb-3">
@@ -66,7 +63,6 @@ function showMachine(id) {
         <div class="card rounded-lg p-4 text-sm whitespace-pre-line">${m.strategy}</div>
       </div>
 
-      <!-- Playfield section -->
       <details class="mt-6 card rounded-lg">
         <summary class="p-4 cursor-pointer font-semibold flex items-center justify-between">
           Playfield Diagram
@@ -83,7 +79,6 @@ function showMachine(id) {
     </div>
   `;
 
-  // Strategy loads after a short delay (mimics bot)
   setTimeout(() => {
     const strat = document.getElementById("strategySection");
     if (strat) {
@@ -111,12 +106,39 @@ function filterMachines(query) {
   );
 }
 
+async function requestMachine(query) {
+  const btn = event.target;
+  btn.disabled = true;
+  btn.textContent = "Requesting from bot...";
+  try {
+    const res = await fetch("/api/request-machine", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ machine: query })
+    });
+    if (res.ok) {
+      btn.textContent = "Requested! Refresh in a minute";
+    } else {
+      btn.textContent = "Request failed — try again";
+      btn.disabled = false;
+    }
+  } catch (e) {
+    btn.textContent = "Request failed — try again";
+    btn.disabled = false;
+  }
+}
+
 function renderSearchResults(results, query) {
   const container = document.getElementById("searchResults");
   if (!results.length) {
     container.innerHTML = `
-      <div class="card rounded-lg p-4 text-center text-slate-400 text-sm">
-        No machines found for “${query}”
+      <div class="card rounded-lg p-6 text-center">
+        <i class="fas fa-search text-3xl text-slate-500 mb-3"></i>
+        <p class="text-lg font-medium">No strategy for “${query}”</p>
+        <p class="text-slate-400 text-sm mt-2 mb-4">This machine isn’t in the app yet. Request it and the Pinball tournament bot will generate the strategy and add it.</p>
+        <button onclick="requestMachine('${query.replace(/'/g, "\\'")}')" class="bg-blue-600 hover:bg-blue-500 text-white px-4 py-2 rounded-lg text-sm font-medium">
+          Request “${query}” from bot
+        </button>
       </div>
     `;
     container.classList.remove("hidden");
@@ -161,5 +183,4 @@ document.getElementById("deepSearch").addEventListener("input", (e) => {
   }
 });
 
-// Init
 renderRecent();
