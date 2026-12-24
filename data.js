@@ -1477,6 +1477,1128 @@ const machines = [
       multipliers: "The Trading Post sells 5x playfield, which stacks with 2x playfield. The third YUKON YETI completion starts 2x playfield."
     },
     strategy: "Easiest mode: Get to the Chopper or White Horse Rapids, stacked with Avalanche MB.\n1. Shoot the left orbit to qualify a mode.\n2. Shoot the Dawson saucer and pick Get to the Chopper or White Horse Rapids.\n3. Get to the Chopper: hit orange shots and pops to build the boat, then shoot the VUK. White Horse Rapids: hit flashing blue shots to build the mode multiplier.\n4. Start Avalanche MB during the mode.\n\nMultiballs: Avalanche MB locks at the Mountain; 3-ball serves balls to the upper flipper, while 4- and 5-ball dumps them onto the lower playfield. Get Ready for Yeti MB can stack with Avalanche MB.\nAdd-a-ball: Avalanche MB adds a ball at the captive ball.\nModel differences: Legendary Edition is the only edition.\nCompetition Install: Not a Stern."
+  },
+  {
+    id: "300",
+    name: "300",
+    manufacturer: "Gottlieb",
+    year: 1975,
+    pinside: "https://pinside.com/pinball/machine/gottlieb-300",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/f8ed5fac-e55a-4b76-b62f-2fc6d8927870-small.jpg",
+    easterEgg: "Bonus is shown as a count of balls in a backglass window, 1K per ball up to 10K.",
+    ballOne: {
+      skillShot: "Plunge for the left of the two top lanes; the ball drops onto the right pop, so nudge the bounce into the upper right bonus saucer.",
+      multiball: "None—single-ball game.",
+      modes: "No modes; build bonus, then collect it in the left (red) saucer.",
+      multipliers: "Ball 5 always gives double bonus."
+    },
+    strategy: "Easiest path: build bonus, then collect it in the left saucer.\n1. From the right flipper, shoot the two upper-left saucers all day. The left saucer collects bonus; the right adds 1K-3K to it.\n2. From the left flipper, shoot the center spinner. Every five spins advances bonus 1K.\n3. At 10K bonus, collecting it is the priority. Bonus can't go past 10K.\n\nGate: nudge the ball into the upper-left lane to open the gate at the right outlane.\nBall control: don't hold the right flipper up to cradle, because the ball can roll out the right gap.\nMultiballs: none.\nAdd-a-ball: none (no multiball).\nModel differences: none.\nCompetition Install: Not applicable (1975 Gottlieb EM)."
+  },
+  {
+    id: "4-square",
+    name: "4 Square",
+    manufacturer: "Gottlieb",
+    year: 1971,
+    pinside: "https://pinside.com/pinball/machine/4-square",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/da1d1b61-a966-49a6-8e01-b399b96e030d-small.jpg",
+    easterEgg: "Completing a fourth set of 1-2-3-4 turns the green targets into a special, which scores nothing in tournament play.",
+    ballOne: {
+      skillShot: "Plunge for a number you still need to finish a 1-2-3-4 set.",
+      multiball: "None—single-ball game.",
+      modes: "No modes; finish sets of 1-2-3-4 from any of the numbers' five spots.",
+      multipliers: "Each completed set raises one group of lanes or targets from 50 to 200."
+    },
+    strategy: "Easiest path: finish exactly three sets of 1-2-3-4, then avoid finishing a fourth.\n1. Hit any 1, 2, 3 or 4 on the playfield (top lanes, side lanes, targets) to finish sets.\n2. Each set raises a group: top lanes, then yellow targets, then green targets.\n3. After three sets, shoot anything that won't finish a fourth set, and keep scoring numbers.\n\nFeeds: read the bounce when the ball leaves the side lanes off the post and nudge it back in play.\nMultiballs: none.\nAdd-a-ball: none (no multiball).\nModel differences: none.\nCompetition Install: Not applicable (1971 Gottlieb EM)."
+  },
+  {
+    id: "abra-ca-dabra",
+    name: "Abra Ca Dabra",
+    manufacturer: "Gottlieb",
+    year: 1975,
+    pinside: "https://pinside.com/pinball/machine/abra-ca-dabra",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/218a908f-f8c9-486f-a70a-3a2d228b5084-small.jpg",
+    easterEgg: "Finishing 1-2-3-4 instantly scores the current bonus value and raises it to the next level, up to 5K.",
+    ballOne: {
+      skillShot: "Plunge for a number you don't have yet. Avoid the 4 on ball one, since a soft plunge can get it later.",
+      multiball: "None—single-ball game.",
+      modes: "No modes; finish 1-2-3-4 sets and knock down all ten drop targets.",
+      multipliers: "Lit targets score the bonus value (1K-5K); unlit targets score 500."
+    },
+    strategy: "Easiest path: finish number sets and clear the drop targets over and over.\n1. Complete sets of 1-2-3-4 through the lanes and targets.\n2. Knock down all ten drop targets, then hit the center stand-up to reset them and raise the bonus value.\n3. Hit lit targets, which score the bonus value.\n4. Repeat.\n\nLanes: with strong flippers you can shoot up the outer 1 and 4 lanes.\nMultiballs: none.\nAdd-a-ball: none (no multiball).\nModel differences: none.\nCompetition Install: Not applicable (1975 Gottlieb EM)."
+  },
+  {
+    id: "addams-family",
+    name: "The Addams Family",
+    manufacturer: "Bally",
+    year: 1992,
+    pinside: "https://pinside.com/pinball/machine/addams-family",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/85401531-c087-4f7d-9484-4e867418560a-small.jpg",
+    easterEgg: "If you trap balls during multiball, holding for about 10 seconds turns the magnets off until the next switch is hit.",
+    ballOne: {
+      skillShot: "Plunge into the saucer at the top of the launch lane. If it goes just long, the ball lands on the right flipper for a catch.",
+      multiball: "Spell GREED at the blue bookcase to open locks, lock balls, then shoot the chair scoop or the vault to start multiball.",
+      modes: "Shoot the lit chair scoop to collect the flashing mansion room. Either ramp relights the chair.",
+      multipliers: "Collect Thing at the saucer for 5M, 10M, 15M and up. The side ramp grows by 1M per shot, up to 10M."
+    },
+    strategy: "Easiest path: bear ramp and electric chair on repeat.\n1. From the right flipper, shoot the bear ramp and catch the ball on the right.\n2. Post-pass to the left flipper and backhand the electric chair, which is the safer chair shot.\n3. Catch the chair exit and shoot the bear ramp again, or post-pass to the right to repeat.\n\nMansion: collect rooms at the lit chair for mode points while you loop.\nMultiballs: lock at the bookcase (GREED), then start at the chair or vault. The second multiball locks at the vault. Jackpots: shoot left of the staircase, then the vault with the upper right flipper. Double jackpot at the vault. Relight the super jackpot at the bookcase. If you drain before a jackpot, restart at the Thing ramp within 20 seconds.\nAdd-a-ball: none documented for multiball.\nModel differences: none.\nCompetition Install: Not applicable (1992 Bally)."
+  },
+  {
+    id: "aerosmith-pro",
+    name: "Aerosmith (Pro)",
+    manufacturer: "Stern",
+    year: 2017,
+    pinside: "https://pinside.com/pinball/machine/aerosmith-pro",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/7b75fd25-db4a-4ac4-be7f-b12bd234a27d-small.jpg",
+    easterEgg: "Pressing the action button to cancel Toybox MB can start a 6-ball multiball with 2x jackpots.",
+    ballOne: {
+      skillShot: "Hold the left flipper and short plunge so the ball falls to the right flipper, then shoot the lit shot for the Super Skill Shot (1M and 2 smart missiles).",
+      multiball: "Toybox MB: shoot the toybox, then the lock saucer. Elevator MB: shoot orbits to light elevator locks, and lock three.",
+      modes: "Choose a song before the plunge, then complete its lit shots to win the song and start a 60-second super feature.",
+      multipliers: "Bonus X rises up to 10X from the inlanes; flippers toggle the lit inlane. AEROSMITH targets qualify shot multipliers."
+    },
+    strategy: "Easiest mode: Rats in the Cellar or Back in the Saddle.\n1. Pick the song before the plunge.\n2. Shoot its lit shots. Rats needs 8 shots; Back in the Saddle needs 8.\n3. After any lit shot, shoot the left scoop to Crank It Up and boost mode scoring.\n4. Use the action button to spot a shot. Finish the song to start the super feature.\n\nMultiballs: Toybox MB, where relocking at the toybox gives 2X (3X with two balls). Elevator MB alternates lit jackpots and the elevator shot.\nAdd-a-ball: none documented for multiball.\nModel differences: Pro has no upper playfield or toys found on Premium/LE.\nCompetition Install: Stern; the action button spots a song shot."
+  },
+  {
+    id: "barracora",
+    name: "Barracora",
+    manufacturer: "Williams",
+    year: 1981,
+    pinside: "https://pinside.com/pinball/machine/barracora",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/497daf72-e3b2-493d-95b7-a705c1d411d6-small.jpg",
+    easterEgg: "Some Barracoras run a tournament ROM that multiplies scoring during multiball (2X for 2 balls, 3X for 3).",
+    ballOne: {
+      skillShot: "Plunge to a top lane you need.",
+      multiball: "Complete the right 5-bank (A-C-O-R-A) in order, then shoot the right orbit to lock a ball in the top left saucer.",
+      modes: "No modes; complete the letter drop banks in order.",
+      multipliers: "Each bank raises the orange Bonus X. Completing both banks raises the green Bonus X, which carries for the game. Max is 25X."
+    },
+    strategy: "Easiest path: letters in order, then lock, then multipliers.\n1. Complete the right drop bank A-C-O-R-A in order.\n2. Shoot the right orbit to lock a ball in the top left saucer.\n3. Complete the left B-A-RR bank in order. That lights multiball start at the lower left saucer.\n4. Keep repeating letter shots to raise both multipliers, and go up top through the spinner for bonus.\n\nLock as save: if the top saucer holds a ball and you drain in single-ball play, that ball is kicked out and play continues.\nMultiballs: start at the lower left saucer after the left bank.\nAdd-a-ball: none in multiball.\nModel differences: a tournament ROM may multiply multiball scoring.\nCompetition Install: Not applicable (1981 Williams)."
+  },
+  {
+    id: "baywatch",
+    name: "Baywatch",
+    manufacturer: "Sega",
+    year: 1995,
+    pinside: "https://pinside.com/pinball/machine/baywatch",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/a6aa69d5-313c-4757-bcde-747c14fcfeb8-small.jpg",
+    easterEgg: "Making the top-lane skill shot on all three balls awards a 50M bonus, for 110M total.",
+    ballOne: {
+      skillShot: "Select top lane for the skill shot (10M on ball 1) and squid pops worth 2M per bumper.",
+      multiball: "Complete the 3 center drop targets to light a lock at the left ramp. Lock 3 balls to start multiball.",
+      modes: "Each Guard shot starts its mode on the third hit. Completing all 5 Guard shots 3 times each qualifies Earthquake.",
+      multipliers: "Completing the S-P-F top lanes adds +1 Bonus X, up to 10X."
+    },
+    strategy: "Easiest mode: Diver Trapped.\n1. Hit a Guard shot 3 times to start its mode. Each first hit to a Guard shot scores a letter; each second hit scores a character.\n2. Diver Trapped: shoot the right hole, ski-pass to the left flipper, and repeat.\n3. CPR: one shot to each of the 3 ramps. Tidal Wave: 3 side ramps from the upper left flipper.\n4. Let Copter Rescue and Shark Cove time out; their shots are drain risks.\n\nGuard Millions: finish G-U-A-R-D. Tourist Season: collect all characters for a 2-ball multiball, then shoot the right ramp on repeat.\nMultiballs: the main multiball jackpots all 5 Guard shots. Earthquake is a 5-ball multiball with saves, started at the center VUK; spam the left ramp.\nAdd-a-ball: none; the left ramp restarts multiball if no jackpot was scored.\nModel differences: none.\nCompetition Install: Not applicable (1995 Sega)."
+  },
+  {
+    id: "big-brave",
+    name: "Big Brave",
+    manufacturer: "Gottlieb",
+    year: 1974,
+    pinside: "https://pinside.com/pinball/machine/big-brave",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/b0338b43-d12c-4d4e-944b-b106dcebac81-small.jpg",
+    easterEgg: "Big Brave is the 2-player version of Big Indian.",
+    ballOne: {
+      skillShot: "Plunge up top toward the lanes.",
+      multiball: "None—single-ball game.",
+      modes: "No modes; go up top for bonus and lanes.",
+      multipliers: "Completing all three top lanes lights double bonus."
+    },
+    strategy: "Easiest path: up top all day.\n1. From the right flipper, shoot the top left drop targets.\n2. From the left flipper, send the ball over the three star rollovers at the top.\n3. Complete the top lanes for double bonus.\n4. Once bonus is maxed and doubled, shoot the vari-target only if you're accurate.\n\nRisk: avoid the round stand-ups, and watch for center drains.\nMultiballs: none.\nAdd-a-ball: none (no multiball).\nModel differences: none.\nCompetition Install: Not applicable (1974 Gottlieb EM)."
+  },
+  {
+    id: "blackout",
+    name: "Blackout",
+    manufacturer: "Williams",
+    year: 1980,
+    pinside: "https://pinside.com/pinball/machine/blackout",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/7b614fdb-f92a-4106-ac78-9c35d8c43151-small.jpg",
+    easterEgg: "Finishing all three drop banks lights the Blackout saucer and scores 30K, but the lit spinners are worth more.",
+    ballOne: {
+      skillShot: "Make a lit top lane to work on Bonus X.",
+      multiball: "None—single-ball game.",
+      modes: "No modes; work the drop banks, then spinners.",
+      multipliers: "Completing all 3 top lanes advances Bonus X, up to 5X. Bonus X carries between balls unless maxed."
+    },
+    strategy: "Easiest path: green drops, then lit spinners, then up top.\n1. Complete the 5 green drop targets on the left. Each bank raises the left orbit value (5K, 10K, 15K, 20K).\n2. Complete the 3 yellow drops at the top right twice to light the right spinners at 3K per spin.\n3. Rip the top right spinner, which also feeds the top lanes for Bonus X.\n4. Otherwise go up top all day.\n\nAvoid: the center red drops are dangerous, and the leftmost yellow drop is hard to hit.\nMultiballs: none.\nAdd-a-ball: none (no multiball).\nModel differences: none.\nCompetition Install: Not applicable (1980 Williams)."
+  },
+  {
+    id: "blue-chip",
+    name: "Blue Chip",
+    manufacturer: "Williams",
+    year: 1976,
+    pinside: "https://pinside.com/pinball/machine/blue-chip",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/2c0db157-8e10-401b-84d1-5899248124a3-small.jpg",
+    easterEgg: "Collected numbers and lit features carry over between balls, so set up early.",
+    ballOne: {
+      skillShot: "Plunge to the top saucer.",
+      multiball: "None—single-ball game.",
+      modes: "No modes; collect numbers to light the saucer and double bonus.",
+      multipliers: "Collecting 1 & 4 and 3 & 6 lights the two mid-lanes for double bonus."
+    },
+    strategy: "Easiest path: set up the saucer and double bonus, then saucer all day.\n1. Shoot through the spinners to collect 1, 2 and 3. This lights the right saucer for 50K.\n2. Collect the 4 and 6 targets to light both mid-lanes for double bonus.\n3. Then shoot the right saucer all day.\n\nAvoid: don't shoot the 5, 7 or 8 targets. The 5 is dangerous, and 7 and 8 work toward a special.\nMultiballs: none.\nAdd-a-ball: none (no multiball).\nModel differences: none.\nCompetition Install: Not applicable (1976 Williams)."
+  },
+  {
+    id: "bobby-orr",
+    name: "Bobby Orr's Power Play",
+    manufacturer: "Bally",
+    year: 1977,
+    pinside: "https://pinside.com/pinball/machine/bobby-orrs-power-play",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/d3491110-3988-462d-b328-7b014058e540-small.jpg",
+    easterEgg: "The return lanes, not playfield rollovers, lower the center post, so a center drain can settle safely on the post.",
+    ballOne: {
+      skillShot: "Send the ball over the top star rollover to raise the center post, then drop it into the top saucer (3K rising to 15K).",
+      multiball: "None—single-ball game.",
+      modes: "No modes; drop targets all day.",
+      multipliers: "Completing either drop bank raises Bonus X (2X, 3X, 5X)."
+    },
+    strategy: "Easiest path: drop targets all day.\n1. Shoot the drop target banks from the bottom flippers. Rebounds often land in the top saucer.\n2. Completing a bank raises Bonus X up to 5X.\n3. Raise the center post with the top star rollover or the center stand-up, then micro-flip to set up drop shots.\n\nUpper flippers: be careful, since their shots drain more often.\nMultiballs: none.\nAdd-a-ball: none (no multiball).\nModel differences: none.\nCompetition Install: Not applicable (1977 Bally)."
+  },
+  {
+    id: "congo",
+    name: "Congo",
+    manufacturer: "Williams",
+    year: 1995,
+    pinside: "https://pinside.com/pinball/machine/congo",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/ed4791c8-ca69-4855-8370-532553f3ad57-small.jpg",
+    easterEgg: "Shooting the Super Score lane with the upper left flipper on the feed doubles the remaining Amy Reflex hurry-up.",
+    ballOne: {
+      skillShot: "Plunge into the left stand-ups when all three are lit (10M), or the left outlane (25M).",
+      multiball: "Collect 5 diamonds from lit shots to light the lock. Lock 3 balls at the left orbit or the shot under the volcano to start multiball.",
+      modes: "Spell G-R-A-Y at the u-turn to start Gray Attack, a lower-playfield punching game.",
+      multipliers: "Completing the A-M-Y top lanes raises Bonus X, up to 5X, and starts the Amy Reflex hurry-up."
+    },
+    strategy: "Easiest path: diamonds toward multiball, plus Gray Attack.\n1. Shoot shots lit for diamonds to collect them.\n2. At 5 diamonds the lock lights. Lock at the left orbit or from the upper flipper under the volcano, and lock 3 to start multiball.\n3. Gray Attack: spell GRAY at the u-turn, then use the flipper buttons to punch letters and spell CONGO (10M per letter).\n4. Spell MAP with the left ramp and collect the award at the right saucer.\n\nMultiballs: jackpots at the left and right ramps. A super jackpot lights at the Super Score lane after a jackpot. Every 100th diamond starts Super Multiball.\nAdd-a-ball: none documented.\nModel differences: none.\nCompetition Install: Not applicable (1995 Williams)."
+  },
+  {
+    id: "corvette",
+    name: "Corvette",
+    manufacturer: "Bally",
+    year: 1994,
+    pinside: "https://pinside.com/pinball/machine/corvette",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/e940ec5e-1e0f-4803-87e8-cd399277231d-small.jpg",
+    easterEgg: "The final Bally code has a Challenge Exploit worth 255M plus the challenge value, but it relies on not flipping.",
+    ballOne: {
+      skillShot: "Plunge to the flashing top lane; the flippers move the flasher (5M, +5M each later skill shot).",
+      multiball: "Shoot the left orbit to light locks at the Engine ramp (left ramp). Lock 3 balls to start LT-5 Multiball.",
+      modes: "Hit a flashing blue shot for a car part, then shoot the Pit to start a Corvette Challenge.",
+      multipliers: "Route 66 awards every second right ramp. Awards 6 and 11 raise Bonus X."
+    },
+    strategy: "Easiest path: Corvette Challenges for cars, then LT-5 Multiball.\n1. Hit the flashing blue shot to collect a car part. The Pit lights green.\n2. Shoot the Pit to start the challenge. Hit major shots or mash the flippers to speed up your car.\n3. Collect cars until multiball.\n\nMultiballs: LT-5 Multiball jackpots at the upper loop (50M) and side ramp (30M); make both to requalify. If you drain to one ball with no jackpot, restart at the Engine ramp within 10 seconds. The first lock needs only 1 left orbit; later locks are harder. Route 66 awards 1, 5 and 10 start a 2-ball multiball. Collect 9 cars for the Puzzle Challenge wizard mode.\nAdd-a-ball: none documented.\nModel differences: none.\nCompetition Install: Not applicable (1994 Bally)."
+  },
+  {
+    id: "creature",
+    name: "Creature from the Black Lagoon",
+    manufacturer: "Bally",
+    year: 1992,
+    pinside: "https://pinside.com/pinball/machine/creature-from-the-black-lagoon",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/fcb22318-9302-491f-a11c-06d5af797bb3-small.jpg",
+    easterEgg: "Move Yer Car can be worth up to 80M if you hit every center shot as the value climbs.",
+    ballOne: {
+      skillShot: "Drop the ball into the flashing PAID lane for Bonus X and an L toward multiball.",
+      multiball: "Spell FILM: F from Kiss shots, I from menu targets or the center hole, L from PAID lanes, M from the right slide. Shoot M again to start multiball.",
+      modes: "Center shot 5 times starts Move Yer Car, a center-shot hurry-up.",
+      multipliers: "The PAID lanes raise Bonus X."
+    },
+    strategy: "Easiest mode: Move Yer Car.\n1. Shoot the center shot 5 times to start it.\n2. The center shot counts down from 8M. Shoot it.\n3. Then shoot it again for 2x, 3x and 4x the collected value within 15 seconds.\n4. Make 8 more center shots to start it again.\n\nMultiballs: in multiball, shoot F, I or M to find the creature, then shoot the hole twice. If you drain a ball, restart at the snack bar hole.\nAdd-a-ball: none documented.\nModel differences: none.\nCompetition Install: Not applicable (1992 Bally)."
+  },
+  {
+    id: "demolition-man",
+    name: "Demolition Man",
+    manufacturer: "Williams",
+    year: 1994,
+    pinside: "https://pinside.com/pinball/machine/demolition-man",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/e7f27c59-5cb2-4931-b254-91a45479d659-small.jpg",
+    easterEgg: "Using only the trigger handles instead of the flipper buttons doubles combo values for the whole game.",
+    ballOne: {
+      skillShot: "Plunge for the lit top lane or the center.",
+      multiball: "The right inlane lights quick freeze; then shoot the left ramp to lock. Stand-ups relight locks. Start multiball by shooting the left orbit into the scoop.",
+      modes: "No separate mode priority; combos and multiball drive scoring.",
+      multipliers: "Completing the top 3 lanes adds to Bonus X."
+    },
+    strategy: "Easiest path: freeze locks, then multiball.\n1. Roll the right inlane for quick freeze, then shoot the left ramp to lock a ball.\n2. Hit stand-ups to relight locks, then repeat the inlane and left ramp.\n3. Start multiball at the scoop via the left orbit, or with the middle shot just right of the left ramp.\n\nCombos: use the trigger handles to double combo values. Each combo adds 1M to bonus, and every 10 combos lights the computer award.\nMultiballs: during multiball, the thumb buttons on the handles score a secret jackpot. If the Cryo-claw is enabled, go for lock freeze.\nAdd-a-ball: none documented.\nModel differences: none.\nCompetition Install: Not applicable (1994 Williams)."
+  },
+  {
+    id: "dipsy-doodle",
+    name: "Dipsy Doodle",
+    manufacturer: "Williams",
+    year: 1970,
+    pinside: "https://pinside.com/pinball/machine/dipsy-doodle",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/75c73215-d393-4610-84e5-fc846c343fee-small.jpg",
+    easterEgg: "Dipsy Doodle is the 4-player version of Doodle Bug, with lower values.",
+    ballOne: {
+      skillShot: "Make the top saucer with the 5000 value lit. The top slings cycle the value.",
+      multiball: "None—single-ball game.",
+      modes: "No modes; go up top until the center post is up, then shoot the 1-4 targets in order.",
+      multipliers: "No bonus multiplier; lighting both bumper colors lights the center bumper for 1000."
+    },
+    strategy: "Easiest path: raise the post, then shoot 1-4 in order.\n1. Go up top until a side lane raises the center post.\n2. Settle the ball between a flipper tip and the post using drop catches, not by holding the flipper up.\n3. Micro-flip, then shoot the lit #1-#4 stand-ups in order.\n4. Then go back up top.\n\nCaution: the rubber by #1 lowers the post. Don't flip too hard when micro-flipping.\nMultiballs: none.\nAdd-a-ball: none (no multiball).\nModel differences: none.\nCompetition Install: Not applicable (1970 Williams EM)."
+  },
+  {
+    id: "eight-ball",
+    name: "Eight Ball",
+    manufacturer: "Bally",
+    year: 1977,
+    pinside: "https://pinside.com/pinball/machine/eight-ball",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/424915f0-10bf-48fd-93a5-989749248bf7-small.jpg",
+    easterEgg: "Using the left kickback turns off the spinner light, so hit the 8-ball pad again to relight it.",
+    ballOne: {
+      skillShot: "Shoot early to the 8-ball pad to light the left kickback and the spinner.",
+      multiball: "None—single-ball game.",
+      modes: "No modes; spinner and candy cane.",
+      multipliers: "Hits 3-5 on the star rollover in the candy cane raise Bonus X (2X, 3X, 5X)."
+    },
+    strategy: "Easiest path: light the spinner, then spinner and candy cane.\n1. From the left flipper early, shoot the candy cane to hit the 8-ball pad. This lights the kickback and the spinner.\n2. From the right flipper, rip the spinner all day.\n3. From the left flipper, shoot the candy cane. Its star rollover raises Bonus X.\n4. Hit the 5 or 6 target when you have the other balls from 1-7. The 8-ball can't be collected until 1-7 are done.\n\nBonus: 3K per pool ball collected.\nMultiballs: none.\nAdd-a-ball: none (no multiball).\nModel differences: this is the 1977 Eight Ball, not Eight Ball Deluxe.\nCompetition Install: Not applicable (1977 Bally)."
+  },
+  {
+    id: "embryon",
+    name: "Embryon",
+    manufacturer: "Bally",
+    year: 1981,
+    pinside: "https://pinside.com/pinball/machine/embryon",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/94c03c47-e869-4ee5-80fa-89a964445dc2-small.jpg",
+    easterEgg: "The captive ball spots EMBRYON letters that set up multiball.",
+    ballOne: {
+      skillShot: "Plunge up top toward the saucer.",
+      multiball: "Slam the captive ball to spot target lights, then hit it to spot EMBRYON letters. Lock at the top right saucer, then hit the drop in front of the captive ball and the captive ball to start multiball.",
+      modes: "No modes; go up top, through the left spinner and to the top right saucer.",
+      multipliers: "Shooting the left spinner completes the L and R top lanes to raise Bonus X."
+    },
+    strategy: "Easiest path: up top, then set up multiball.\n1. Go up top through the left spinner to the top right saucer.\n2. When the ball leaves the saucer, shoot through the gate to the upper left.\n3. Work the captive ball and drops toward multiball.\n\nMultiballs: lock at the top right saucer, then drop target and captive ball to start.\nAdd-a-ball: none documented.\nOutlane: light both A and B inlanes to enable the right outlane flipper.\nModel differences: none.\nCompetition Install: Not applicable (1981 Bally)."
+  },
+  {
+    id: "firepower",
+    name: "Firepower",
+    manufacturer: "Williams",
+    year: 1980,
+    pinside: "https://pinside.com/pinball/machine/firepower",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/01d68b36-8d23-4d63-9a36-9531c0f16243-small.jpg",
+    easterEgg: "A tilt resets lock and multiplier progress.",
+    ballOne: {
+      skillShot: "Plunge any unlit lane for 1,000 and a bonus advance.",
+      multiball: "Complete the 1-6 stand-ups twice to light all three lock saucers. Lock all three balls to start multiball.",
+      modes: "No modes; light the spinner, then rip it.",
+      multipliers: "Completing the F-I-R-E top lanes raises Bonus X, up to 5X."
+    },
+    strategy: "Easiest path: light the spinner, then rip it.\n1. Shoot the 6 center stand-ups (1-6) until the left spinner is lit.\n2. Go up top through the spinner from the right flipper.\n3. Complete 1-6 again to light all locks, then lock 3 balls for multiball.\n\nMultiballs: play as in single-ball play, completing FIRE lanes and POWER targets and ripping the spinner.\nAdd-a-ball: none documented.\nKickback: in competition mode, all six targets are needed to relight it.\nModel differences: some copies have drop targets instead of stand-ups; the rules are the same.\nCompetition Install: Not applicable (1980 Williams)."
+  },
+  {
+    id: "fish-tales",
+    name: "Fish Tales",
+    manufacturer: "Williams",
+    year: 1992,
+    pinside: "https://pinside.com/pinball/machine/fish-tales",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/a7c8a8a1-2f47-4be7-9457-08ecc1c2b734-small.jpg",
+    easterEgg: "After 3 jackpots, the captive ball lights for unlimited 100M super jackpots for the rest of multiball.",
+    ballOne: {
+      skillShot: "Plunge for a lit top lane.",
+      multiball: "Shoot the Caster's Club VUK on the right to lock balls. Lock 3 to start multiball.",
+      modes: "Make 6 shots to the lit center ramp to start Monster Fish, then collect at the upper saucer via the left orbit.",
+      multipliers: "Completing the L-I-E top lanes raises Bonus X, up to 7X."
+    },
+    strategy: "Easiest mode: Monster Fish.\n1. Shoot the lit center ramp 6 times to start Monster Fish.\n2. It starts at 20M and drops to 5M over 15 seconds.\n3. Shoot the left orbit to the upper saucer to collect it.\n\nMultiballs: lock a ball during multiball, then shoot the spinner to the Fish Finder saucer for a jackpot. Locking a second ball lights double jackpot.\nAdd-a-ball: none documented.\nModel differences: none.\nCompetition Install: Not applicable (1992 Williams)."
+  },
+  {
+    id: "flintstones",
+    name: "The Flintstones",
+    manufacturer: "Williams",
+    year: 1994,
+    pinside: "https://pinside.com/pinball/machine/flintstones",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/6baf3f9c-34d8-4f0f-9dff-3b30aebe459a-small.jpg",
+    easterEgg: "Starting Dino Frenzy before finishing CONCRETE makes the multiball 4 balls.",
+    ballOne: {
+      skillShot: "Plunge to the flashing DIG lane; the flippers move it (5M and a CONCRETE letter).",
+      multiball: "Spell CONCRETE, then start multiball at the upper loop or right orbit. Each BED or ROCK drop bank gives 2 letters.",
+      modes: "Collect 1-2-3 from the lit ramps to start the flashing mode. Pops change which mode is lit.",
+      multipliers: "Completing the DIG lanes adds +2 Bonus X, up to 10X."
+    },
+    strategy: "Easiest mode: Dino Frenzy, stacked with multiball.\n1. Collect CONCRETE letters, but don't finish CONCRETE yet.\n2. Make 1-2-3 on the lit ramps and pick Dino Frenzy, a 2-ball frenzy.\n3. Then finish CONCRETE and start multiball for a 4-ball multiball.\n4. Hit the 3 Dino targets, which score the Dino value (starts at 10M).\n\nOther modes: Fred's Choice (upper loop, right orbit, center lane). Avoid Eat at Joe's hurry-ups.\nMultiballs: jackpot at the center lane; super jackpot at the upper-flipper dead-end lane. Three strikes in a row start Bowl-a-Rama, a 2-ball multiball.\nAdd-a-ball: none; restart multiball at the upper loop or right orbit within 20 seconds if no jackpot.\nModel differences: none.\nCompetition Install: Not applicable (1994 Williams)."
+  },
+  {
+    id: "big-hurt",
+    name: "Frank Thomas' Big Hurt",
+    manufacturer: "Gottlieb",
+    year: 1995,
+    pinside: "https://pinside.com/pinball/machine/big-hurt",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/63c11ed9-b6ac-4bac-b219-825a00acb9d5-small.jpg",
+    easterEgg: "Trading in exactly 16 trading cards doubles your entire score.",
+    ballOne: {
+      skillShot: "Plunge up the middle of the center ramp toward the glove.",
+      multiball: "Regular multiball can be chosen at Players Choice (right gap) when lit, or come as a bullpen award. The 7th Inning Stretch is a 4-ball multiball.",
+      modes: "Rounds (modes) start at the right hole when lit.",
+      multipliers: "Super jackpot is 100M per completed inning, up to 900M."
+    },
+    strategy: "Easiest path: raise the jackpot, play innings, then multiball.\n1. Shoot the flashing right orbit in single-ball play to raise the regular jackpot by 10M.\n2. Shoot the left gap to complete innings and raise the super jackpot.\n3. At Players Choice, always pick the right-side award to keep advancing toward more multiballs.\n4. Start regular multiball: home run for jackpot, orbit, home run for double, orbit, home run for super.\n\nCards: trade 10-12 cards the first time; later, aim for exactly 16 to double your score.\nAdd-a-ball: in regular multiball, the 3rd and 4th balls are plunged in after the first two home runs.\nModel differences: none.\nCompetition Install: Not applicable (1995 Gottlieb)."
+  },
+  {
+    id: "fun-land",
+    name: "Fun Land",
+    manufacturer: "Gottlieb",
+    year: 1968,
+    pinside: "https://pinside.com/pinball/machine/fun-land",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/8adec91b-45f8-4b2a-b370-44e0f37f2f9c-small.jpg",
+    easterEgg: "A tilt ends the whole game on Fun Land.",
+    ballOne: {
+      skillShot: "Plunge up top toward the spinners.",
+      multiball: "None—single-ball game.",
+      modes: "No modes; shoot the spinners.",
+      multipliers: "None."
+    },
+    strategy: "Easiest path: shoot the spinners and hope for 500.\n1. Shoot either spinner.\n2. The spinner scores 5, 50 or 500 depending on where it stops, not per spin.\n3. Keep shooting spinners; one stop on 500 beats a lot of other scoring.\n\nValues: bumpers and slings score 1 or 10, and lanes and targets score 50.\nLuck: results depend heavily on spinner stops.\nMultiballs: none.\nAdd-a-ball: none (no multiball).\nModel differences: none.\nCompetition Install: Not applicable (1968 Gottlieb EM)."
+  },
+  {
+    id: "funhouse",
+    name: "Funhouse",
+    manufacturer: "Williams",
+    year: 1990,
+    pinside: "https://pinside.com/pinball/machine/funhouse",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/6ff7016e-5d1c-4615-b9c8-2aa6d7979b0d-small.jpg",
+    easterEgg: "Collecting all 6 Mirror awards qualifies the Mirror scoop for Super Frenzy.",
+    ballOne: {
+      skillShot: "Soft plunge to the right flipper to raise the bumper value, then shoot the Mirror scoop. Or plunge behind Rudy's head into the hidden saucer for 250K.",
+      multiball: "Advance the clock to 11:30 to qualify the lock. Lock 2 balls in the Hidden Hallway (center lane left of Rudy), then shoot Rudy's mouth to start multiball.",
+      modes: "Shoot the lit Mirror scoop for awards such as quick multiball.",
+      multipliers: "No playfield multiplier; Frenzy scoring is added to end-of-ball bonus."
+    },
+    strategy: "Easiest path: two multiballs, stacked with frenzy.\n1. Advance the clock to 11:30 with pops, targets and major shots.\n2. Lock 2 balls in the Hidden Hallway, then shoot Rudy's mouth for multiball.\n3. During multiball, shoot the trap door from the upper left flipper (2M, +1M each, max 10M). The left ramp reopens it.\n4. Play Mirror features and collect all 6 awards for Super Frenzy.\n\nMultiballs: quick multiball is 2 balls, with each Rudy mouth shot worth 1M.\nAdd-a-ball: none; restart a 2-ball multiball at the Hidden Hallway within 12 seconds if no trap door was made.\nModel differences: none.\nCompetition Install: Not applicable (1990 Williams)."
+  },
+  {
+    id: "ghostbusters-pro",
+    name: "Ghostbusters (Pro)",
+    manufacturer: "Stern",
+    year: 2016,
+    pinside: "https://pinside.com/pinball/machine/ghostbusters",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/745a5bd8-48ce-4693-9674-aff84a63478b-small.jpg",
+    easterEgg: "Making the skill shot awards 10% of your total score.",
+    ballOne: {
+      skillShot: "Select the right loop skill shot and the K in PKE for playfield X, then shoot the right loop before any other major shot.",
+      multiball: "Collect 10/30/50 ghosts or hit the left captive ball stack to light the lock at the left ramp. Lock 3 to start Storage Facility MB.",
+      modes: "Follow the Apartment ladder of scenes; finishing a scene with the right loop starts the next one.",
+      multipliers: "Shoot the left captive balls when lit for playfield multipliers, then hit the stand-ups beside the left ramp (2X and 3X, stacking to 6X)."
+    },
+    strategy: "Easiest mode: Okay Who Brought the Dog.\n1. Shoot the left ramp, left loop and right loop to finish it.\n2. The right loop at the end starts the next scene.\n3. Spook Central: left ramp to lock the hurry-up, then 4 lit shots.\n4. Work through Gozer and Stay Puft.\n\nMultiballs: Storage Facility MB jackpots at lit ghost shots. When all ghosts are collected, the left ramp scores super jackpot, up to 3 times.\nAdd-a-ball: none documented.\nModel differences: Pro lacks the Premium/LE Slimer and subway toys.\nCompetition Install: Stern; use competition settings."
+  },
+  {
+    id: "golden-arrow",
+    name: "Golden Arrow",
+    manufacturer: "Gottlieb",
+    year: 1977,
+    pinside: "https://pinside.com/pinball/machine/golden-arrow",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/168dbd72-2935-4857-a0a4-5f2f02d87fa6-small.jpg",
+    easterEgg: "A number scores 10K when both the number and the arrow on it are lit.",
+    ballOne: {
+      skillShot: "Plunge up top toward the lanes.",
+      multiball: "None—single-ball game.",
+      modes: "No modes; shoot lit numbers.",
+      multipliers: "None."
+    },
+    strategy: "Easiest path: lit numbers, ideally with the arrow.\n1. Shoot lit numbers and lanes. Lit numbers score 5000 the first time, then 500.\n2. If the lit arrow sits on a lit number you can reach, shoot it for 10K.\n3. Once all numbers are collected, go up top for bumpers and the 5K green stand-ups.\n\nRisk: drains everywhere, so watch rebounds and nudge.\nMultiballs: none.\nAdd-a-ball: none (no multiball).\nModel differences: none.\nCompetition Install: Not applicable (1977 Gottlieb EM)."
+  },
+  {
+    id: "guardians-pro",
+    name: "Guardians of the Galaxy (Pro)",
+    manufacturer: "Stern",
+    year: 2017,
+    pinside: "https://pinside.com/pinball/machine/stern-guardians-of-the-galaxy",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/444f71ee-62ff-4fdd-8f6f-801ec8bb0d30-small.jpg",
+    easterEgg: "Half of the points from a finished mode go to bonus and carry over.",
+    ballOne: {
+      skillShot: "Plunge for the lit lane, then shoot yellow mode shots.",
+      multiball: "Groot MB: hit Groot to open his mouth, lock at the same shot, and lock 3. Orb MB: hit the drop target, then the stand-up behind it, 3 times.",
+      modes: "Start the selected mode at the right scoop. Modes are represented by colors.",
+      multipliers: "Completing the 5 orange rollovers flashes the green X lights for double value shots."
+    },
+    strategy: "Easiest mode: Sibling Rivalry.\n1. Choose Sibling Rivalry before the plunge, or start it at the right scoop.\n2. Shoot 10 ramps to complete it.\n3. Then shoot the right ramp to collect all the mode points again.\n4. Start the next mode at the scoop. Quill's Quest is a 2-ball mode, and Knowhere needs 8 ramps or orbits.\n\nMultiballs: completed mode shots during Groot MB score 5X. Completing 4 modes lights Cherry Bomb MB at the right scoop.\nAdd-a-ball: during Groot MB or Orb MB, the mystery award at the scoop can give an add-a-ball.\nModel differences: Pro lacks the Groot toy found on Premium/LE.\nCompetition Install: Stern; use competition settings."
+  },
+  {
+    id: "guns-n-roses-de",
+    name: "Guns 'N Roses (Data East)",
+    manufacturer: "Data East",
+    year: 1994,
+    pinside: "https://pinside.com/pinball/machine/guns-n-roses",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/6fc9a843-4965-462d-a4e6-8f1c86c9e8dd-small.jpg",
+    easterEgg: "If you haven't played multiball by ball 3, it is lit for you at the start of ball 3.",
+    ballOne: {
+      skillShot: "Choose Super Pops (2M per hit for the ball) if the pops are sensitive, or Add Member to progress toward multiball.",
+      multiball: "Add all 6 band members by shooting the right saucer to start 6-ball multiball.",
+      modes: "Shoot the Guitar saucer to start the lit mode. Pops change the mode; the gun trigger locks it in.",
+      multipliers: "The Double insert in front of the upper flipper doubles some modes at the inner loop."
+    },
+    strategy: "Easiest mode: Lite Coma.\n1. Shoot the Guitar saucer to start the lit mode. Catch the ball on the upper flipper.\n2. Lite Coma lights the right saucer to start Coma MB, a 2-ball multiball.\n3. Shoot the right saucer within about 20 seconds for 10M plus pop value, and get an add-a-ball.\n4. If Double is lit, shoot the inner loop.\n\nMultiballs: in 6-ball MB, shoot both ramps, then the right saucer for 100M and an add-a-ball. Repeat, then the super jackpot lights at the inner loop (250M). Axl MB and Dizzy MB are mode multiballs.\nAdd-a-ball: right saucer after both ramps in main MB; Coma MB awards one on its jackpot.\nModel differences: this is the 1994 Data East game, not the JJP Guns N' Roses.\nCompetition Install: Not applicable (1994 Data East)."
+  },
+  {
+    id: "hook",
+    name: "Hook",
+    manufacturer: "Data East",
+    year: 1992,
+    pinside: "https://pinside.com/pinball/machine/hook",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/845144ce-47a2-458f-85c3-72007c36bfaa-small.jpg",
+    easterEgg: "Locking a ball ejects a new ball to the shooter lane for a skill shot; missing it starts a 2-ball multiball.",
+    ballOne: {
+      skillShot: "Plunge precisely into the indicated numbered hole (1M times ball number). It also spots a stand-up toward the lock.",
+      multiball: "Hit the 9 stand-ups to light the lock. Lock at the lane right of the left ramp, then make skill shots to add balls.",
+      modes: "Shoot the skull to qualify a mode, then start it at the scoop on the middle right. Bumpers rotate the mode.",
+      multipliers: "The Max X mode raises Bonus X to 10X."
+    },
+    strategy: "Easiest path: left ramp on Data East code, or modes on Chad Code.\n1. On Data East 4.08 code, spam the left ramp. Combos raise its value from 250K.\n2. On Chad Code 5.01, play modes from the scoop, plus Shoot Clocks (3 right ramps) and Home Run (3 right orbits).\n3. Qualify and start multiball.\n\nMultiballs: jackpots alternate between ramps, starting with the left. Base jackpot is 5M on DE code and 10M on Chad Code.\nAdd-a-ball: lock a ball during multiball, then hit either ramp within 12 seconds to add the 3rd ball. If you drain before a jackpot, restart at the lock within 12 seconds.\nModel differences: rules differ between the official and fan firmware.\nCompetition Install: Not applicable (1992 Data East)."
+  },
+  {
+    id: "iron-man-vault",
+    name: "Iron Man (Vault Edition)",
+    manufacturer: "Stern",
+    year: 2014,
+    pinside: "https://pinside.com/pinball/machine/iron-man-ve",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/2c2f3f12-bc87-41b4-821a-81a8d68ca835-small.jpg",
+    easterEgg: "The Vault Edition reuses the 2010 Iron Man rules with new art.",
+    ballOne: {
+      skillShot: "Plunge for the lit lane.",
+      multiball: "Shoot the Whiplash shot (left of the right ramp) 5 times to start Whiplash MB. Repeated War Machine shots start War Machine MB.",
+      modes: "5 ramp shots start the Bogey mode. Raise Monger with spinner shots, then shoot Monger.",
+      multipliers: "No main multiplier noted."
+    },
+    strategy: "Easiest path: Whiplash MB, stacked.\n1. Shoot the Whiplash shot 5 times, which may be easier from the left flipper.\n2. Start Whiplash MB.\n3. Stack it with War Machine MB or the Bogey ramp mode.\n\nOther: Do or Die is a 50M hurry-up; shoot the middle spinner, then again.\nOrbit: bump the right side as the ball comes around the left orbit to keep it off the right sling.\nMultiballs: Whiplash MB and War Machine MB.\nAdd-a-ball: none documented.\nModel differences: Vault Edition plays like the 2010 Iron Man.\nCompetition Install: Stern; use competition settings."
+  },
+  {
+    id: "jacks-to-open",
+    name: "Jacks to Open",
+    manufacturer: "Gottlieb",
+    year: 1984,
+    pinside: "https://pinside.com/pinball/machine/jacks-to-open",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/491d851a-c2cb-4326-967c-6ef4f70e047a-small.jpg",
+    easterEgg: "Jacks to Open is a solid-state remake of Jacks Open, with scores ten times higher.",
+    ballOne: {
+      skillShot: "Plunge for an outer top lane to light a star bumper for 10K.",
+      multiball: "None—single-ball game.",
+      modes: "No modes; finish poker hands on the drop targets.",
+      multipliers: "A royal flush earns double bonus."
+    },
+    strategy: "Easiest path: finish poker hands quickly.\n1. Shoot drop targets to finish two Jacks, then three Queens.\n2. Then make a full house of three Queens and two Kings.\n3. Then make the royal flush of all five hearts.\n4. Repeat, finishing each hand in as few shots as possible.\n\nBonus: 10K per card earned.\nMultiballs: none.\nAdd-a-ball: none (no multiball).\nModel differences: none.\nCompetition Install: Not applicable (1984 Gottlieb)."
+  },
+  {
+    id: "johnny-mnemonic",
+    name: "Johnny Mnemonic",
+    manufacturer: "Williams",
+    year: 1995,
+    pinside: "https://pinside.com/pinball/machine/johnny-mnemonic",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/a61135d5-45c0-46ba-9be0-1a4ad2832429-small.jpg",
+    easterEgg: "Spinner millions awards 10M per spin in end-of-ball bonus, so don't tilt.",
+    ballOne: {
+      skillShot: "Hit the lit top lane (25M times skill shots made).",
+      multiball: "Cyberspace MB: shoot the spinner or right orbit for the first lock, then relight the lock at Crazy Bob's.",
+      modes: "The center VUK starts modes. The saucer (Crazy Bob's) relights the mode shot.",
+      multipliers: "Riot and NAS Cure modes help raise Bonus X through lanes."
+    },
+    strategy: "Easiest mode: Riot (Access Code 2).\n1. Shoot the center VUK to start the mode and pick Riot.\n2. Riot is a bumper mode: spinners and the right orbit feed the bumpers, at 5M each.\n3. Make 4 shots to complete it. Lanes completed during it raise Bonus X.\n4. Completing a mode lights Crazy Bob's for 100M times items obtained.\n\nModes: NAS Cure (4 VUK shots) is the second-best mode.\nMultiballs: quick MB lights both ramps for 50M.\nAdd-a-ball: none documented.\nModel differences: none.\nCompetition Install: Not applicable (1995 Williams)."
+  },
+  {
+    id: "jokerz",
+    name: "Jokerz!",
+    manufacturer: "Williams",
+    year: 1988,
+    pinside: "https://pinside.com/pinball/machine/jokerz",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/b49e7873-cd3a-42b6-b4f2-99eb6e63e136-small.jpg",
+    easterEgg: "Hitting both ramps within 20 seconds on the last ball doubles your score, but it's high risk.",
+    ballOne: {
+      skillShot: "Plunge into a lit upper lane (100K, +100K next time).",
+      multiball: "Hit the center ramp target to raise the ramp, then shoot it to lock. 2 locks start multiball.",
+      modes: "No modes; drop banks and multiball.",
+      multipliers: "Spelling B-E-T in the lower lanes raises Bonus X by 1X, up to 7X."
+    },
+    strategy: "Easiest path: drop banks and the one-way gate, then multiball.\n1. Shoot the one-way gate between the upper left drops and the bumpers to spot royal flush cards (10K).\n2. Complete drop banks. Completing all three starts a 12-15 second hurry-up.\n3. Raise the center ramp and lock 2 balls for multiball.\n\nMultiballs: 4 ramps during multiball score a jackpot. There is no ball save at the start.\nAdd-a-ball: none; the one-way gate during multiball starts 20 seconds of 2X playfield, which doesn't double jackpots.\nModel differences: none.\nCompetition Install: Not applicable (1988 Williams)."
+  },
+  {
+    id: "jungle-queen",
+    name: "Jungle Queen",
+    manufacturer: "Gottlieb",
+    year: 1977,
+    pinside: "https://pinside.com/pinball/machine/jungle-queen",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/bf88fcf1-56a4-427b-be2e-ee208a353721-small.jpg",
+    easterEgg: "Bonus is automatically doubled on the last ball.",
+    ballOne: {
+      skillShot: "Plunge for the B lane. A and C can also be scored at the inlanes.",
+      multiball: "None—single-ball game.",
+      modes: "No modes; finish drop banks, then lit lanes or saucers.",
+      multipliers: "Completing A-B-C doubles bonus."
+    },
+    strategy: "Easiest path: drop banks, then lit 5K lanes and saucers.\n1. Complete all 5 drop targets on each side to build bonus and light that side's upper lane for 5K.\n2. Then shoot the saucer just above the lit lane for 5K. A miss may still roll down the lit lane.\n3. Complete A-B-C to double bonus.\n\nFlippers: use the small upper flippers for control, but shoot mainly from the lower flippers.\nMultiballs: none.\nAdd-a-ball: none (no multiball).\nModel differences: none.\nCompetition Install: Not applicable (1977 Gottlieb EM)."
+  },
+  {
+    id: "knockout",
+    name: "Knockout",
+    manufacturer: "Bally",
+    year: 1974,
+    pinside: "https://pinside.com/pinball/machine/knockout",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/c9f80f84-902f-49e6-a8fc-ff04112669ab-small.jpg",
+    easterEgg: "The center saucer scores 30, then 300, then 3000 per shot for the rest of the ball.",
+    ballOne: {
+      skillShot: "Plunge up top through a spinner.",
+      multiball: "None—single-ball game.",
+      modes: "No modes; go up top through either spinner.",
+      multipliers: "Double bonus is one of the center awards, cycling on switch hits."
+    },
+    strategy: "Easiest path: up top through the spinners.\n1. Shoot up top through either spinner.\n2. Keep going up top until double bonus lights.\n3. Ignore the two bottom stand-ups and don't shoot the center saucer directly; it's risky.\n\nFeeds: learn how the spinner returns and the saucer kickout behave, and dead bounce or catch as needed.\nMultiballs: none.\nAdd-a-ball: none (no multiball).\nModel differences: none.\nCompetition Install: Not applicable (1974 Bally EM)."
+  },
+  {
+    id: "lethal-weapon-3",
+    name: "Lethal Weapon 3",
+    manufacturer: "Data East",
+    year: 1992,
+    pinside: "https://pinside.com/pinball/machine/lethal-weapon-3",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/a013c048-7dc5-4367-a469-e61141c36a2b-small.jpg",
+    easterEgg: "The plunger is a gun: pull its trigger to shoot at targets on the display.",
+    ballOne: {
+      skillShot: "Pull the gun trigger when the moving target is in the sights on the display.",
+      multiball: "Shoot either drop bank to light the red, yellow and blue lights, then shoot the VUK (upper center lane) to start multiball.",
+      modes: "Hit a lit saucer to start a stunt video; pull the trigger on cue.",
+      multipliers: "Shooting the left orbit subway lights a rollover; completing all three rollovers raises Bonus X."
+    },
+    strategy: "Easiest path: drop banks, then multiball.\n1. Shoot either drop bank to light the multiball lights.\n2. Shoot the VUK to start multiball.\n3. Collect the jackpot at the left ramp. Two balls on the ramp close together score double jackpot.\n\nMultiballs: the second multiball starts from the other drop bank. The lit saucer lights double jackpot; the subway can give quadruple. Any saucer relights the jackpot.\nAdd-a-ball: none documented.\nModes: cut the correct wire in Red/Blue Wire for Unlimited Millions.\nModel differences: none.\nCompetition Install: Not applicable (1992 Data East)."
+  },
+  {
+    id: "lucky-ace",
+    name: "Lucky Ace",
+    manufacturer: "Williams",
+    year: 1974,
+    pinside: "https://pinside.com/pinball/machine/lucky-ace",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/bb5aa542-cb05-43b6-aef3-7c4e59c52d24-small.jpg",
+    easterEgg: "This was an add-a-ball version, where the right return lane could add balls to play.",
+    ballOne: {
+      skillShot: "Plunge up top.",
+      multiball: "None—single-ball game.",
+      modes: "No modes; card stand-ups and the center rollover disks.",
+      multipliers: "Completing the 1-9 center disks once lights double bonus, twice lights triple bonus."
+    },
+    strategy: "Easiest path: card stand-ups and the center disks.\n1. From the right flippers (top and bottom), shoot the A-K-Q-J-10 stand-ups.\n2. Shooting crosswise at the cards from the upper flipper rolls the 1-9 center disks.\n3. Complete 1-9 for double, then triple bonus.\n4. From the left flippers, shoot the lane next to the upper flipper.\n\nBonus: base bonus maxes at 10,000.\nMultiballs: none.\nAdd-a-ball: none (tournament settings disable extra balls).\nModel differences: none.\nCompetition Install: Not applicable (1974 Williams EM)."
+  },
+  {
+    id: "mad-world",
+    name: "Mad World",
+    manufacturer: "Bally",
+    year: 1964,
+    pinside: "https://pinside.com/pinball/machine/mad-world",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/587e11c1-9216-475d-ad16-9a0c6ddb7472-small.jpg",
+    easterEgg: "Mad World (1964) has one of the earliest optional multiballs, using a Free Ball Alley.",
+    ballOne: {
+      skillShot: "Plunge up top toward the A-B-C-D rollovers.",
+      multiball: "A lit designated rollover opens the Free Ball Gate, and the ball locks in the right-side alley. A new ball is served. Hit 2 of the 3 yellow inserts to advance the locked ball; at the end it goes to the shooter lane, and you can plunge it for 2-ball play.",
+      modes: "No modes.",
+      multipliers: "None."
+    },
+    strategy: "Easiest path: bumpers and the free ball alley.\n1. Go up top and roll lit lanes to open the Free Ball Gate.\n2. Send the ball into the alley to lock it.\n3. Hit 2 of the 3 yellow inserts (two mushroom bumpers and a rollover) to advance the locked ball each step.\n4. When it is freed to the shooter lane, plunge it while the other ball is in play for 2-ball play, or save it.\n\nScoring: the score maxes at 1,999, and freeing the alley ball scores 100.\nMultiballs: optional 2-ball play.\nAdd-a-ball: none.\nModel differences: none.\nCompetition Install: Not applicable (1964 Bally EM). A tilt ends that player's game."
+  },
+  {
+    id: "mars-trek",
+    name: "Mars Trek",
+    manufacturer: "Sonic",
+    year: 1977,
+    pinside: "https://pinside.com/pinball/machine/mars-trek",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/d937c9e3-0f91-4d95-b7b6-5b28a0d1e52b-small.jpg",
+    easterEgg: "Collecting bonus at the saucer doesn't award a doubler you've earned, so it can be better not to collect.",
+    ballOne: {
+      skillShot: "Try for the top saucer for a bonus advance.",
+      multiball: "None—single-ball game.",
+      modes: "No modes; go up top for bonus, then collect at the right saucer.",
+      multipliers: "The center target activates double bonus for the letter it lights."
+    },
+    strategy: "Easiest path: up top for bonus, then collect.\n1. Go up top to maximize bonus.\n2. Collect bonus in the saucer on the right, then repeat.\n3. Hit the center target for double bonus only if you need the letter it lights.\n\nFlippers: mostly ignore the upper right flipper unless you need a save.\nMultiballs: none.\nAdd-a-ball: none (no multiball).\nModel differences: none.\nCompetition Install: Not applicable (1977 Sonic)."
+  },
+  {
+    id: "metallica-pro",
+    name: "Metallica (Pro)",
+    manufacturer: "Stern",
+    year: 2013,
+    pinside: "https://pinside.com/pinball/machine/metallica",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/73b05a42-9dbe-460d-a710-7a01085b4911-small.jpg",
+    easterEgg: "Collecting 7 super jackpots lights super jackpots at every orbit, ramp and Sparky for all later Electric Chair multiballs.",
+    ballOne: {
+      skillShot: "Plunge to the flashing top lane. For the super skill shot, hold the left flipper and shoot a major shot.",
+      multiball: "Electric Chair MB: shoot Sparky up the center until the 3 arrows flash, then start MB. Grave Marker MB: knock down 3 drops, then shoot the end-of-lane target.",
+      modes: "Collect 12 each of Electric Chairs, Grave Markers, Snakes and Coffins, then shoot the scoop to start a Crank It Up mode.",
+      multipliers: "During any multiball, hit all 4 Pick targets to light the Snake for 2X playfield. Completing FUEL lights 2X at the dead-end lane."
+    },
+    strategy: "Easiest path: Electric Chair MB, with add-a-ball.\n1. Shoot Sparky up the center until multiball is lit (about 10 shots), then start it.\n2. Hit the 4 Pick targets to qualify the Snake.\n3. Shoot the Snake for an add-a-ball, 2X playfield for 20 seconds and a ball save.\n4. Jackpots are both orbits and Sparky. Fill the power meter, then shoot Sparky for super jackpot.\n\nAfter MB: play Grave Marker MB, Snake MB or Casket MB, or qualify Crank It Up. Fade To Black and For Whom The Bell Tolls are strong modes.\nMultiballs: Snake MB, Casket MB and Grave Marker MB can stack.\nAdd-a-ball: Pick targets, then the Snake, in any multiball.\nModel differences: Pro has a captive ball at the Coffin; Premium/LE use the hammer.\nCompetition Install: Stern; use competition settings."
+  },
+  {
+    id: "monopoly",
+    name: "Monopoly",
+    manufacturer: "Stern",
+    year: 2001,
+    pinside: "https://pinside.com/pinball/machine/monopoly",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/6ec7642d-e068-4289-8dba-df1808e84847-small.jpg",
+    easterEgg: "Every player starts the game with 1,500 points, Monopoly's starting money.",
+    ballOne: {
+      skillShot: "Short plunge to the water works saucer or the top right saucer.",
+      multiball: "Monopoly MB: lock 2 balls via the center ramp, then shoot the right ramp to start.",
+      modes: "Most modes aren't worth chasing; keep working multiball and board movement.",
+      multipliers: "No main playfield multiplier."
+    },
+    strategy: "Easiest path: move around the board and play Monopoly MB.\n1. Shoot the right ramp to light the Dice Lane, then roll the dice to move on the board.\n2. Ramps also advance the board. The Railroad ramp (left) is repeatable.\n3. Lock 2 balls at the center ramp, then shoot the right ramp for Monopoly MB.\n\nMultiballs: in Monopoly MB, the side ramp is a 1M jackpot and Electric Company is 2M. The Railroad ramp relights jackpots. Railroad MB needs 5 lit left ramps. Cash Grab opens the center ramp for 15 seconds.\nAdd-a-ball: none documented.\nWizard: collect all properties, then shoot the Dice Lane for Land Grab.\nModel differences: none.\nCompetition Install: Not applicable (2001 Stern Whitestar)."
+  },
+  {
+    id: "mustang-pro",
+    name: "Mustang (Pro)",
+    manufacturer: "Stern",
+    year: 2014,
+    pinside: "https://pinside.com/pinball/machine/mustang-2014",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/435b9dc9-a504-4555-b3d8-b032c9070bb0-small.jpg",
+    easterEgg: "Each gear multiball can be played only once per game, so later ones must be qualified at a different gear.",
+    ballOne: {
+      skillShot: "Hold the left flipper on the plunge. The GEARS drops rotate a light; hit A when lit for 2 gear advances.",
+      multiball: "Shoot the GEARS drop bank to advance gears. Gears 3-6 qualify multiball at the scoop.",
+      modes: "Modes are chosen before the plunge; they are generally less valuable than multiball.",
+      multipliers: "Hit the 3 purple N2O stand-ups, then the end of the left dead-end lane, for 2X playfield for 20 seconds."
+    },
+    strategy: "Easiest path: Gears MB, with N2O doubled.\n1. Shoot the GEARS drops to reach gear 3 or higher.\n2. Hit the N2O targets to light 2X playfield.\n3. Shoot the scoop to start Gears MB, then collect N2O for 2X.\n4. Complete the RPM targets, then hit that bank on a timer for 2M per target, doubled during N2O.\n\nMultiballs: super jackpot is the sum of gears up to your current gear, collected as a hurry-up at the captive ball. Burnout MB: hit the captive ball 4 times, then the scoop.\nAdd-a-ball: none documented.\nModel differences: Pro lacks Premium/LE toys.\nCompetition Install: Stern; use competition settings."
+  },
+  {
+    id: "mystic",
+    name: "Mystic",
+    manufacturer: "Bally",
+    year: 1980,
+    pinside: "https://pinside.com/pinball/machine/mystic",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/804cf729-caa5-489e-91ba-023b729fdb6f-small.jpg",
+    easterEgg: "Tic-tac-toe lines award 9,000 bonus and are held for the whole game.",
+    ballOne: {
+      skillShot: "Plunge to the top saucer, which lights the spinner and spots a star.",
+      multiball: "None—single-ball game.",
+      modes: "No modes; drop targets and the captive ball.",
+      multipliers: "The captive ball raises Bonus X (2X, 3X, 4X) once base bonus is significant."
+    },
+    strategy: "Easiest path: drops for bonus, then captive ball for Bonus X.\n1. Get a ball in the saucer to light the spinners.\n2. Shoot the 3 drop banks to fill the tic-tac-toe board and build bonus. Focus on the side banks.\n3. Rip the spinners when lit.\n4. Backhand the captive ball from the right flipper for Bonus X once bonus is big.\n\nStars: collect all 4 lit stars for 10K.\nMultiballs: none.\nAdd-a-ball: none (no multiball).\nModel differences: none.\nCompetition Install: Not applicable (1980 Bally)."
+  },
+  {
+    id: "panthera",
+    name: "Panthera",
+    manufacturer: "Gottlieb",
+    year: 1980,
+    pinside: "https://pinside.com/pinball/machine/panthera",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/38628306-ff8a-4dee-9b61-868660bcd9e3-4c3e6977-small.jpg",
+    easterEgg: "Lit drop targets score 5K; unlit ones score only 500.",
+    ballOne: {
+      skillShot: "Plunge up top toward the colored lanes.",
+      multiball: "None—single-ball game.",
+      modes: "No modes; light colors, then drop targets.",
+      multipliers: "Knock down all three lit drops of one color to raise Bonus X, up to 5X."
+    },
+    strategy: "Easiest path: light colors up top, then drop targets.\n1. Go up top via the left spinner and the right star rollover until all four colors are lit.\n2. Then shoot the lit drop targets all day to raise Bonus X.\n3. Once the left saucer is lit to collect bonus, collect it at 3X or more.\n\nBonus: base bonus goes up to 29K, and resets when collected, but the multiplier is kept.\nMultiballs: none.\nAdd-a-ball: none (no multiball).\nModel differences: none.\nCompetition Install: Not applicable (1980 Gottlieb)."
+  },
+  {
+    id: "road-show",
+    name: "Red & Ted's Road Show",
+    manufacturer: "Williams",
+    year: 1994,
+    pinside: "https://pinside.com/pinball/machine/road-show-red-and-teds",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/53ed2c34-ff10-4df8-b534-159a5461384f-small.jpg",
+    easterEgg: "If Bob's souvenir briefly shows \"uranium $3/chunk\", mash the flippers to start Construction Mania, worth 3M per shot.",
+    ballOne: {
+      skillShot: "Short plunge to the skill shot sign, or full plunge to hit Ted's head.",
+      multiball: "4 shots to Ted's head light the lock at the left spinner. After 2 locks, shoot Ted to start multiball.",
+      modes: "Shoot the scoop from the right flipper to start a mode.",
+      multipliers: "No main playfield multiplier."
+    },
+    strategy: "Easiest mode: Miami.\n1. Shoot the scoop to start a mode.\n2. In Miami, shoot the spinner over and over during the 20-second mode. Stand-ups raise the value.\n3. Shoot opposite ramps to add miles toward the next city.\n\nMultiballs: jackpots alternate Ted, then Red. After Ted, the ball kicks to the upper left flipper; hit Red early. Trap the other multiball balls on the right and shoot Ted from the left.\nAdd-a-ball: none documented.\nModel differences: none.\nCompetition Install: Not applicable (1994 Williams)."
+  },
+  {
+    id: "rollergames",
+    name: "Rollergames",
+    manufacturer: "Williams",
+    year: 1990,
+    pinside: "https://pinside.com/pinball/machine/rollergames",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/547d7de7-573b-4715-924f-b07e1d33d490-small.jpg",
+    easterEgg: "Sudden death mode happens at random; you can't trigger it.",
+    ballOne: {
+      skillShot: "Plunge up top.",
+      multiball: "Complete the 3 green drops in the right center, then shoot the pit to set up the upper flipper shot to the top ramp/loop for the lock. Lock balls to start 3-ball multiball.",
+      modes: "No modes to prioritize.",
+      multipliers: "No main playfield multiplier."
+    },
+    strategy: "Easiest path: drops, then multiball.\n1. Complete the 3 green drop targets.\n2. Shoot the pit.\n3. From the upper flipper, shoot the top ramp/loop to lock.\n4. Repeat locks to start multiball, then shoot the top ramp/loop from the upper flipper for jackpots.\n\nHole: the magnet grabs the ball; then shoot the upper loop for 1.5M.\nAdd-a-ball: none documented.\nModel differences: none.\nCompetition Install: Not applicable (1990 Williams)."
+  },
+  {
+    id: "scuba",
+    name: "Scuba",
+    manufacturer: "Gottlieb",
+    year: 1970,
+    pinside: "https://pinside.com/pinball/machine/scuba",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/33f1bb91-17c9-44a8-bf85-daacf172d96c-small.jpg",
+    easterEgg: "Completing the five hidden stand-ups raises lane values from 50 to 300, and the values hold between balls.",
+    ballOne: {
+      skillShot: "Plunge up top toward the bumpers.",
+      multiball: "None—single-ball game.",
+      modes: "No modes; hit the five stand-ups below the top lanes.",
+      multipliers: "None."
+    },
+    strategy: "Easiest path: up top, aiming at the hidden stand-ups.\n1. Shoot up top between the bumpers.\n2. Nudge so the ball hits the five stand-ups below the top lanes. Hit the two open targets on their edges so the ball zigzags.\n3. Once lanes are worth 300, keep going up top to collect them.\n\nTiming: finish the stand-ups as early in the game as possible.\nMultiballs: none.\nAdd-a-ball: none (no multiball).\nModel differences: none.\nCompetition Install: Not applicable (1970 Gottlieb EM)."
+  },
+  {
+    id: "shrek",
+    name: "Shrek",
+    manufacturer: "Stern",
+    year: 2008,
+    pinside: "https://pinside.com/pinball/machine/shrek",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/0cc9f9a0-9f2e-478b-864a-1ecf22878ff4-small.jpg",
+    easterEgg: "Shrek reuses the Family Guy playfield layout with new art and software.",
+    ballOne: {
+      skillShot: "Soft plunge to hit the lowest lit Baby drop target.",
+      multiball: "Baby MB: complete the Baby drop bank 3 times. Donkey MB: spell PINBALL with the scoop, play Donkey Pinball on the mini-playfield, then hit the mini-playfield shots.",
+      modes: "Hit the Gingy spinner enough times to light the scoop, then shoot the scoop to start the flashing Swamp mode.",
+      multipliers: "Pops advance bumper values; Un-Happy Hour doubles scoring for 20 seconds."
+    },
+    strategy: "Easiest mode: Dinner Theater.\n1. Spin the Gingy spinner to light SWAMP at the scoop.\n2. Shoot the scoop to start the flashing Swamp mode. Bumpers change which mode is lit.\n3. Dinner Theater: hit each of the 6 characters once within 30 seconds.\n4. Complete Swamp modes and Prince Charming modes toward the Swamp wizard mode.\n\nMultiballs: Dragon MB is a 2-ball Prince Charming mode with 6 jackpots, then a super jackpot at the Castle Guard lane.\nAdd-a-ball: in Donkey MB, lit captive balls spell PINBALL to add a ball. Add-a-ball can also come from mystery.\nModel differences: none.\nCompetition Install: Stern SAM; use competition settings."
+  },
+  {
+    id: "space-shuttle",
+    name: "Space Shuttle",
+    manufacturer: "Williams",
+    year: 1984,
+    pinside: "https://pinside.com/pinball/machine/space-shuttle",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/085eaaab-c2ca-4adc-a43c-3ac8fdd2b320-small.jpg",
+    easterEgg: "The shuttle ramp raises the center post for a short time.",
+    ballOne: {
+      skillShot: "Plunge up top.",
+      multiball: "Lock balls in the side saucers, knock down the drops in front of the shuttle ramp, then shoot the shuttle ramp to start multiball.",
+      modes: "No modes; spinner and drop targets.",
+      multipliers: "Completing the U-S-A top lanes raises Bonus X."
+    },
+    strategy: "Easiest path: spinner all day, with drops along the way.\n1. From the left flipper, rip the spinner.\n2. Complete the drop bank left of the spinner as often as possible. Each completion raises the spinner value by 1K, up to 7K, and opens the outlane gate.\n3. Lock balls in the side saucers for multiball.\n\nMultiballs: the jackpot cycles, so shoot it when it is near 40K.\nAdd-a-ball: none documented.\nModel differences: none.\nCompetition Install: Not applicable (1984 Williams)."
+  },
+  {
+    id: "spider-man",
+    name: "Spider-Man",
+    manufacturer: "Stern",
+    year: 2007,
+    pinside: "https://pinside.com/pinball/machine/spiderman",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/20e2a5e5-d2d2-42a2-8b92-37699e5a2842-small.jpg",
+    easterEgg: "The 2016 Vault Edition changed the theme but kept the same rules and playfield.",
+    ballOne: {
+      skillShot: "Plunge for the lit lane.",
+      multiball: "Octopus MB needs only two shots: the left drop targets, then the octopus shot on the right.",
+      modes: "Complete white lights around the playfield to begin a mode.",
+      multipliers: "No main playfield multiplier."
+    },
+    strategy: "Easiest path: Octopus MB.\n1. Hit the left drop targets.\n2. Shoot the octopus shot on the right to start Octopus MB.\n3. Complete white lights to start modes between multiballs.\n\nMultiballs: Black Suit MB uses the target right of the spinner, then the spinner starts it. If two balls are trapped on the left flipper, backhand the goblin shot on the right; it's a safe shot.\nAdd-a-ball: none documented.\nModel differences: none.\nCompetition Install: Stern; use competition settings."
+  },
+  {
+    id: "spirit-of-76",
+    name: "The Spirit of 76",
+    manufacturer: "Gottlieb",
+    year: 1975,
+    pinside: "https://pinside.com/pinball/machine/spirit-of-76",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/39cada95-9f37-482f-8003-310a1c50c4ac-small.jpg",
+    easterEgg: "Completing all 8 drop targets twice lights the center saucer for 4X bonus.",
+    ballOne: {
+      skillShot: "Make the C lane, which lights the center star rollover for bonus advances.",
+      multiball: "None—single-ball game.",
+      modes: "No modes; letters, then drop targets.",
+      multipliers: "Completing the drops lights the center saucer for double bonus."
+    },
+    strategy: "Easiest path: letters, drops, then double bonus.\n1. Go up top until you have all five letters (A-E).\n2. Complete the drop targets.\n3. With both done, shoot the center saucer for double bonus when lit. The light cycles.\n4. Then go up top all day.\n\nNudging: nudge rebounds off the drops to keep the ball alive.\nMultiballs: none.\nAdd-a-ball: none (no multiball).\nModel differences: none.\nCompetition Install: Not applicable (1975 Gottlieb EM)."
+  },
+  {
+    id: "surf-champ",
+    name: "Surf Champ",
+    manufacturer: "Gottlieb",
+    year: 1976,
+    pinside: "https://pinside.com/pinball/machine/surf-champ",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/20dbd289-4c53-4f41-8efb-2b7ed80e3aa2-small.jpg",
+    easterEgg: "Completing the star rollovers resets the drop targets and lights the spinner.",
+    ballOne: {
+      skillShot: "The left orbit is fine if its feed is good; otherwise plunge for the lit top lane.",
+      multiball: "None—single-ball game.",
+      modes: "No modes; build the saucer value, then collect it.",
+      multipliers: "No bonus multiplier."
+    },
+    strategy: "Easiest path: build saucer value, then saucer all day.\n1. Bias right: shoot over the 5 star rollovers toward the drop targets to raise the saucer value.\n2. Once the value is high, bias left: shoot the upper right saucer from the left flipper.\n3. From the right flipper, shoot the left lane to the top.\n\nBonus: drop targets add bonus.\nMultiballs: none.\nAdd-a-ball: none (no multiball).\nModel differences: none.\nCompetition Install: Not applicable (1976 Gottlieb EM)."
+  },
+  {
+    id: "target-pool",
+    name: "Target Pool",
+    manufacturer: "Gottlieb",
+    year: 1969,
+    pinside: "https://pinside.com/pinball/machine/target-pool",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/df4da97c-5e03-44dd-94c2-4378ed073441-small.jpg",
+    easterEgg: "Collecting all 15 numbers turns the 100-point inlanes into a special worth nothing.",
+    ballOne: {
+      skillShot: "Ball 1: plunge for the 6 lane. Ball 2: the 8 lane. Ball 3: the 7 lane.",
+      multiball: "None—single-ball game.",
+      modes: "No modes; collect number targets.",
+      multipliers: "None."
+    },
+    strategy: "Easiest path: up top, collecting 14 of 15 numbers.\n1. Go up top to collect number targets.\n2. Collect 14 of the 15 numbers, leaving the 5 or 11 uncollected, since they are hardest.\n3. Don't collect all 15, or the inlanes stop scoring 100.\n4. If a left or right arrow stand-up is lit, bank up top off it for 300.\n\nAvoid: the center 7 arrow targets are dangerous.\nMultiballs: none.\nAdd-a-ball: none (no multiball).\nModel differences: none.\nCompetition Install: Not applicable (1969 Gottlieb EM)."
+  },
+  {
+    id: "taxi",
+    name: "Taxi",
+    manufacturer: "Williams",
+    year: 1988,
+    pinside: "https://pinside.com/pinball/machine/taxi",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/efe57b50-2f3c-4af4-b8cc-2379cad1141a-small.jpg",
+    easterEgg: "A locked ball carries between players, so another player can steal multiball by making the left ramp.",
+    ballOne: {
+      skillShot: "Plunge to the spin-out value shown by the light. Better to fall short than pass 100K.",
+      multiball: "Collect a lit passenger to qualify the lock at Express Lane 1 (right dead-end scoop), then shoot the left ramp to start 2-ball multiball.",
+      modes: "No modes; passengers and multiball.",
+      multipliers: "Completing the C-A-B lanes adds +1 Bonus X, up to 5X."
+    },
+    strategy: "Easiest path: passengers, then multiball.\n1. Collect lit passengers: Drac (left scoop), Santa, Lola (center drops), Gorbie and Pinbot (right drops).\n2. Lock at Express Lane 1, then shoot the left ramp for multiball.\n3. In multiball, shoot Express Lane 1, then Express Lane 2 (Dracula) within 15 seconds for 300K and 100K ramps for the rest of multiball.\n\nJackpot: collecting all 5 passengers starts a jackpot hurry-up at Gorbie.\nAdd-a-ball: none; there is no ball save in multiball.\nModel differences: none.\nCompetition Install: Not applicable (1988 Williams)."
+  },
+  {
+    id: "time-fantasy",
+    name: "Time Fantasy",
+    manufacturer: "Williams",
+    year: 1983,
+    pinside: "https://pinside.com/pinball/machine/time-fantasy",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/7eef194a-8666-49a2-9bae-966ad9472b7a-small.jpg",
+    easterEgg: "During Snail Time there is an unlimited ball save with no time penalty.",
+    ballOne: {
+      skillShot: "Plunge to the flashing top lane to spot a TIME letter. The 1 lane adds 10 seconds to Snail Time.",
+      multiball: "None—no multiball.",
+      modes: "Snail Time is a timed feature started by spelling TIME.",
+      multipliers: "Completing the 1-5 top lanes adds +1 playfield multiplier, up to 5X. The FANTASY stand-ups raise Bonus X (2X, 3X, 5X, 10X)."
+    },
+    strategy: "Easiest path: 1-5 lanes for playfield X, then Snail Time.\n1. Complete the 1-5 top lanes to raise the playfield multiplier.\n2. Spell T-I-M-E at the upper left dead-end lane target to start Snail Time.\n3. During Snail Time, shoot the left orbit for the top lanes and keep collecting.\n4. When it ends, spell TIME again and repeat.\n\nTiming: build Snail Time length before starting it (lit inlanes, the 1 lane, FANTASY). After the first one, the base time drops to 15 seconds.\nMultiballs: none.\nAdd-a-ball: none.\nModel differences: none.\nCompetition Install: Not applicable (1983 Williams)."
+  },
+  {
+    id: "toy-story-4-le",
+    name: "Toy Story 4 (LE)",
+    manufacturer: "Jersey Jack",
+    year: 2022,
+    pinside: "https://pinside.com/pinball/machine/jjp-toy-story-4-le",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/4308ceef-6b8f-4b3f-8609-e0310abe993c-small.jpg",
+    easterEgg: "The skill shot gives 3 attempts before a ball is auto-plunged.",
+    ballOne: {
+      skillShot: "Short plunge into the Woody saucer (100K and +5X bonus multiplier), then shoot the upper loop for more.",
+      multiball: "Road Trip MB: hit the drop target above the spinner wheel to open the lock lane, then lock 3. Buzz Quick MB: hit the inner voice saucer enough times, then once more.",
+      modes: "The left ramp starts modes.",
+      multipliers: "The Woody saucer skill shot adds +5X bonus multiplier. Pops raise the playfield multiplier during Buzz MB."
+    },
+    strategy: "Easiest path: start a mode, then stack Road Trip MB.\n1. Shoot the left ramp to start a mode.\n2. Open the lock lane with the drop target and lock balls.\n3. Start Road Trip MB during the mode.\n4. Jackpots are lit shots. After enough jackpots, the super jackpot lights at the lock lane drop.\n\nMultiballs: Carnival MB comes from ramp tickets and carnival games. Shot multipliers at the captive ball multiply the next jackpot.\nAdd-a-ball: in Road Trip MB, shoot the lock lane to add a ball, unlimited times until a super jackpot is collected.\nModel differences: LE adds features over the Collector's Edition; rules are similar.\nCompetition Install: Not applicable (Jersey Jack)."
+  },
+  {
+    id: "tri-zone",
+    name: "Tri Zone",
+    manufacturer: "Williams",
+    year: 1979,
+    pinside: "https://pinside.com/pinball/machine/tri-zone",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/4b8106d0-cd08-45e8-a1f5-bd73592281d1-small.jpg",
+    easterEgg: "TRI progress is saved between balls, but zones reset each ball.",
+    ballOne: {
+      skillShot: "Plunge up top toward the A B lanes.",
+      multiball: "None—single-ball game.",
+      modes: "No modes; lit targets and up top.",
+      multipliers: "Completing the top A B lanes (or inlanes) adds +1 Bonus X, up to 5X."
+    },
+    strategy: "Easiest path: lit targets, otherwise up top.\n1. Hit any lit 10,000-point stand-up facing you.\n2. If none are lit, go up top.\n3. Spell Z-O-N-E to light the spinner and raise target values to 10K.\n\nBonus: the spinner lane advances bonus.\nMultiballs: none.\nAdd-a-ball: none (no multiball).\nModel differences: none.\nCompetition Install: Not applicable (1979 Williams)."
+  },
+  {
+    id: "wwf-royal-rumble",
+    name: "WWF Royal Rumble",
+    manufacturer: "Data East",
+    year: 1994,
+    pinside: "https://pinside.com/pinball/machine/royal-rumble-wwf",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/a12b74c6-09e2-4866-9e70-fb58e418ea91-small.jpg",
+    easterEgg: "Starting multiball on ball 1 awards a 10M bonus.",
+    ballOne: {
+      skillShot: "Plunge for the skill shot award shown.",
+      multiball: "Collect all 9 wrestlers at the wrestler shots, then shoot the left ramp, right lane, loop or top hole to start multiball.",
+      modes: "Start the lit mode at a lit Start Mode sinkhole. Wrestler shots change the lit mode.",
+      multipliers: "No main playfield multiplier."
+    },
+    strategy: "Easiest mode: Sleeper Hold Super Pops.\n1. Use wrestler shots to move the lit mode to Sleeper Hold.\n2. Shoot a lit Start Mode hole.\n3. Hit 14 bumpers for 30M.\n4. Raise the Undertaker (left drops) is also simple.\n\nMultiballs: one wrestler shot is lit for a jackpot. Collect all 9 wrestlers to light the super jackpot at the top hole. If a jackpot timer runs out, another ball is launched. If multiball isn't lit by ball 3, it is lit for you. Completing all 9 modes qualifies the Royal Rumble 6-ball wizard mode.\nAdd-a-ball: a jackpot timeout launches another ball. Restart a 2-ball multiball at a start shot within 15 seconds if you drain with no jackpot.\nModel differences: none.\nCompetition Install: Not applicable (1994 Data East)."
+  },
+  {
+    id: "wheel-of-fortune",
+    name: "Wheel of Fortune",
+    manufacturer: "Stern",
+    year: 2007,
+    pinside: "https://pinside.com/pinball/machine/wheel-of-fortune",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/767df9b6-51fa-4d89-ae27-99869d94ce49-small.jpg",
+    easterEgg: "The left outlane leads to two Free Spin lanes that can relaunch a drained ball.",
+    ballOne: {
+      skillShot: "Plunge strongly but not all the way around the Toss-Up loop, then shoot the scoop for a hurry-up.",
+      multiball: "Hit the MULTIBALL stand-ups to qualify multiball at the scoop, then shoot the scoop to start 3-ball multiball.",
+      modes: "Spell BONUS on the major shots, then shoot the scoop to start a random Bonus Wheel mode.",
+      multipliers: "The left or right ramp doubles the next shot; combo both for 4X."
+    },
+    strategy: "Easiest mode: Ramp Rampage.\n1. Spell B-O-N-U-S on the major shots.\n2. Shoot the scoop to start a Bonus Wheel mode. You get a random one.\n3. In Ramp Rampage, shoot ramps; each ramp raises its multiplier.\n4. Start a mode before multiball so both run together.\n\nPuzzles: hit contestants to guess letters and solve puzzles. Trip MB starts from solving a prize puzzle or a Trip in the prize bank.\nMultiballs: Wheel of Fortune MB jackpots go single, double, triple, then super (5X).\nAdd-a-ball: none documented.\nModel differences: the unofficial 6.02 tournament ROM adds mode completion.\nCompetition Install: Stern SAM; use competition settings."
+  },
+  {
+    id: "whirlwind",
+    name: "Whirlwind",
+    manufacturer: "Williams",
+    year: 1990,
+    pinside: "https://pinside.com/pinball/machine/whirlwind",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/aec4d863-706c-4145-844c-20564279f242-small.jpg",
+    easterEgg: "Every plunge awards a light for free.",
+    ballOne: {
+      skillShot: "Soft plunge into a drop target (100K each).",
+      multiball: "Knock out all flashing colors to light the lock on the ramp, then lock balls for multiball.",
+      modes: "No separate modes; collect lights and scoop awards.",
+      multipliers: "No main playfield multiplier."
+    },
+    strategy: "Easiest path: lights via the side ramp, then multiball.\n1. Shoot the side ramp to earn lights. The yellow shot is dangerous, so use the side ramp to spot it.\n2. Knock out all flashing colors, starting with red and yellow.\n3. Lock balls on the ramp for multiball.\n4. Collect ready scoop awards, such as Light Million (collect on the next side ramp) or quick multiball.\n\nMultiballs: stack quick multiball with regular multiball to raise ramp jackpots.\nAdd-a-ball: none documented.\nModel differences: none.\nCompetition Install: Not applicable (1990 Williams)."
+  },
+  {
+    id: "white-water",
+    name: "White Water",
+    manufacturer: "Williams",
+    year: 1993,
+    pinside: "https://pinside.com/pinball/machine/white-water",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/e0573fb9-26b0-4071-aa81-e4d44d6515e9-small.jpg",
+    easterEgg: "Starting 5X Playfield before locking the third multiball ball keeps jackpots at 5X for the whole multiball.",
+    ballOne: {
+      skillShot: "Soft plunge to the upper playfield, then shoot the left lane, Insanity Falls.",
+      multiball: "Hit the two green stand-ups beside the center No Way Out lane to qualify locks. Lock 3 balls in No Way Out to start multiball.",
+      modes: "Shoot Insanity Falls when its light is yellow, then Bigfoot Bluff to start the selected Whirlpool mode.",
+      multipliers: "Whirlpool modes include 5X Playfield for 25 seconds. Each RIVER completion raises River Class, which multiplies hazards and bonus."
+    },
+    strategy: "Easiest mode: Whirlpool Challenge or Advance Raft.\n1. Get to the upper playfield via No Way Out or the left ramp.\n2. Shoot Insanity Falls when lit yellow, then Bigfoot Bluff to start the Whirlpool mode. Pops change the selection.\n3. Whirlpool Challenge: shoot balls into the whirlpool. Man Overboard: hit any yellow hazard.\n4. Hit flashing hazard shots to advance the Raft toward Wet Willie's.\n\nMultiballs: at multiball start, shoot Insanity Falls with each ball to set the jackpot. Jackpots stay at Insanity Falls. Gold Rush is a 2-ball multiball.\nAdd-a-ball: none; restart a 2-ball multiball at No Way Out within 20 seconds if no jackpot.\nModel differences: none.\nCompetition Install: Not applicable (1993 Williams)."
+  },
+  {
+    id: "willy-wonka",
+    name: "Willy Wonka & The Chocolate Factory",
+    manufacturer: "Jersey Jack",
+    year: 2019,
+    pinside: "https://pinside.com/pinball/machine/willy-wonka-and-the-chocolate-factory-standard",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/8e3dbe10-0dd9-4adb-a27e-c377a52d7880-small.jpg",
+    easterEgg: "Collecting golden tickets is the path toward the game's bigger features.",
+    ballOne: {
+      skillShot: "Short plunge to the scoop under Wonkavision, or to the upper flipper to make the upper ramp.",
+      multiball: "Gobstopper MB: shoot the gobstopper secret machine to open the lock, and lock 3 balls. Kid MB: collect kids at the captive ball, then shoot the lane near the upper left flipper.",
+      modes: "Modes start at the upper right side under the TV.",
+      multipliers: "Each collected kid raises the Kid MB jackpot multiplier."
+    },
+    strategy: "Easiest path: left ramp and captive ball, toward multiball.\n1. When unsure, shoot the left ramp, then the captive ball, on repeat.\n2. Backhand the gobstopper lock shot. Shoot the secret machine to open it, and lock 3.\n3. In Gobstopper MB, the left and right ramps are jackpots and the center ramp is double.\n\nMultiballs: after 3 ramp jackpots, collect Gobstopper jackpots; 5 earn a golden ticket. Kid MB jackpots are multiplied by kids collected.\nAdd-a-ball: none documented.\nModel differences: Pinball Map lists no edition, so this card covers the Standard edition.\nCompetition Install: Not applicable (Jersey Jack)."
+  },
+  {
+    id: "world-cup",
+    name: "World Cup",
+    manufacturer: "Williams",
+    year: 1978,
+    pinside: "https://pinside.com/pinball/machine/world-cup",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/869ddefe-9dcc-437b-92e2-52a8cc4519cd-small.jpg",
+    easterEgg: "World Cup (1978) is a solid-state game, not the 1994 World Cup Soccer.",
+    ballOne: {
+      skillShot: "Plunge up top.",
+      multiball: "None—single-ball game.",
+      modes: "No modes; go up top.",
+      multipliers: "No main multiplier noted."
+    },
+    strategy: "Easiest path: up top, preferably up the left side.\n1. Shoot up top, preferably up the left side.\n2. Keep the ball up top for lanes and bonus.\n3. Bias the right flipper for left-side shots.\n\nMultiballs: none.\nAdd-a-ball: none (no multiball).\nModel differences: none.\nCompetition Install: Not applicable (1978 Williams)."
+  },
+  {
+    id: "world-cup-soccer",
+    name: "World Cup Soccer",
+    manufacturer: "Bally",
+    year: 1994,
+    pinside: "https://pinside.com/pinball/machine/world-cup-soccer",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/b4f8da44-a716-4047-ad32-3b5c63323893-small.jpg",
+    easterEgg: "The launch button relights the goal for a jackpot once per game during multiball.",
+    ballOne: {
+      skillShot: "Shoot any flashing lane in the plunger contraption (5M, 10M, 30M and a spotted city).",
+      multiball: "Shoot the 4 main shots to light multiball locks. Locks are collected at either ramp. Final Draw MB, when lit, starts at the scoop.",
+      modes: "Shoot 4 goals to light the TV award at the scoop.",
+      multipliers: "No main playfield multiplier."
+    },
+    strategy: "Easiest path: goals and locks toward multiball.\n1. Shoot goals for points and TV awards.\n2. Light locks with the 4 main shots, then lock at the ramps.\n3. Start multiball, and shoot the goal for jackpots.\n4. Ramp shots relight the jackpot. Jackpots grow as multiball goes on.\n\nTravel: shoot the spinner or ramps to light travel, then the spinner to travel to a new city.\nAdd-a-ball: none documented.\nModel differences: none.\nCompetition Install: Not applicable (1994 Bally)."
+  },
+  {
+    id: "xs-and-os",
+    name: "X's & O's",
+    manufacturer: "Bally",
+    year: 1984,
+    pinside: "https://pinside.com/pinball/machine/xs-and-os",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/0657a524-245a-4d2c-9eaf-f708aeb43238-small.jpg",
+    easterEgg: "The skill shot is on a short timer, so be ready as soon as your turn starts.",
+    ballOne: {
+      skillShot: "Plunge just past the 1-way gate but short of the lane switch (100K first time).",
+      multiball: "None—single-ball game.",
+      modes: "No modes; tic-tac-toe targets and top drops.",
+      multipliers: "No bonus multiplier."
+    },
+    strategy: "Easiest path: fill the tic-tac-toe card, then top drops.\n1. On ball 1, complete the 9 tic-tac-toe stand-ups to lock in a 90K bonus that carries over.\n2. Try to make all targets the same symbol. Each 3-in-a-row adds 20K.\n3. Go up top via the left orbit, or toward the upper right flipper and its drop bank.\n\nBonus: max bonus is 350K.\nMultiballs: none.\nAdd-a-ball: none (no multiball).\nModel differences: none.\nCompetition Install: Not applicable (1984 Bally)."
+  },
+  {
+    id: "x-men-pro",
+    name: "X-Men (Pro)",
+    manufacturer: "Stern",
+    year: 2012,
+    pinside: "https://pinside.com/pinball/machine/x-men",
+    playfieldImage: "",
+    backglass: "https://img.opdb.org/a92c5c93-815a-45d7-afec-05709d8e6d8d-small.jpg",
+    easterEgg: "Every 10 combos gives you Deadpool for the next villain round.",
+    ballOne: {
+      skillShot: "Short plunge to the upper flipper, then hit the left ramp.",
+      multiball: "Bash Wolverine until the red multiball light flashes, then hit it to start multiball.",
+      modes: "Pick Sentinels for a villain mode, then Shadow King. Juggernaut stacks well with multiball.",
+      multipliers: "No main playfield multiplier."
+    },
+    strategy: "Easiest path: Wolverine multiball.\n1. Bash Wolverine until multiball flashes.\n2. Hit Wolverine to start multiball.\n3. Shoot the left or right side shown on the screen, then hit Wolverine.\n\nModes: villain modes; stack Juggernaut with multiball.\nAdd-a-ball: none documented.\nModel differences: Pro lacks Premium/LE features.\nCompetition Install: Stern; use competition settings."
   }
 ];
 
